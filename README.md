@@ -24,6 +24,8 @@ Java 17 · Spring Boot · Spring Security · Spring JDBC · PostgreSQL · Docker
 
 The [Java migration is under review](https://github.com/nguyenhonggiang2407/YangHomestay/pull/3); the default branch still contains the PHP implementation. The Java portfolio demo uses a disposable PostgreSQL database: accounts, favorites, and bookings reset on server restart. Reception is disabled publicly. The retained [PHP/Supabase demo](https://yanghomestay.helioho.st/customer/) runs separately. [Java deployment scope](https://github.com/nguyenhonggiang2407/YangHomestay/blob/deploy/java-portfolio-demo-2026-11-19/docs/java-demo-deployment.md)
 
+The [YangHomestay 2.0 interface is in Draft PR #7](https://github.com/nguyenhonggiang2407/YangHomestay/pull/7): responsive photos, accessible galleries, district-aware matching, and verified local booking flows. [Screenshots and scope](https://github.com/nguyenhonggiang2407/YangHomestay/blob/feature/immersive-web-animation/docs/screenshots/README.md) · [Test report](https://github.com/nguyenhonggiang2407/YangHomestay/blob/feature/immersive-web-animation/docs/TEST_REPORT.md). The live demos still run their separate release versions; the 2.0 hosting update is pending.
+
 ### 2. RunwayStudio
 
 Fashion storefront with a private wardrobe and cash-on-delivery checkout. The backend locks inventory rows before writing the order, inventory changes, and order history in one transaction. MySQL acceptance tests cover buyers competing for the last item, checkout retries, and stock restoration after cancellation.
