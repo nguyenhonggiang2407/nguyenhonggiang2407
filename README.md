@@ -51,6 +51,25 @@ The repository preserves the original DTDD branch history and credits its MIT re
 
 Render demos can take time to start. Use fictional details because temporary H2 and SQLite data can reset. YangRent uses mock payments. The repositories document test coverage and the scope of the demos. [YangRent source and image credits](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/source-notice.md) · [YangHomestay image credits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/image-sources.md)
 
+## Desktop Java project
+
+### [YangChat · Yang](https://github.com/nguyenhonggiang2407/Yang)
+
+Java 17 Swing and TCP single-room chat with a member list and manual reconnect. The server supports up to 16 connected clients and defaults to localhost. This desktop networking project has no authentication, TLS, persistent history or cloud service.
+
+[Download demo](https://github.com/nguyenhonggiang2407/Yang/releases/tag/yangchat-v1.0.0) · [Windows x64 ZIP](https://github.com/nguyenhonggiang2407/Yang/releases/download/yangchat-v1.0.0/YangChat-1.0.0-windows-x64.zip) · [Source and setup](https://github.com/nguyenhonggiang2407/Yang) · [CI](https://github.com/nguyenhonggiang2407/Yang/actions/runs/47054433036) · [Verification](https://github.com/nguyenhonggiang2407/Yang/blob/master/docs/VALIDATION.md)
+
+Developed in the existing Yang repository, retaining its earlier Java coursework and history. The Windows portable demo includes its Java runtime and is unsigned; the alternative Java ZIP needs a Java 17+ desktop runtime. This is a desktop download, not a web demo.
+
+<details>
+<summary>YangChat — real Windows portable app with three local clients</summary>
+
+[![YangChat client Chi receiving local test messages with three connected members](https://raw.githubusercontent.com/nguyenhonggiang2407/Yang/2c1cce0137d7bab3d0b51d0234acc8affd2211ac/docs/screenshots/client-chi-three-members.jpg)](https://github.com/nguyenhonggiang2407/Yang/releases/tag/yangchat-v1.0.0)
+
+Unedited native capture from the extracted portable app, using fictional local names/messages. [Screenshot provenance](docs/SCREENSHOTS.md) · [Actual executable and CI checks](https://github.com/nguyenhonggiang2407/Yang/blob/2c1cce0137d7bab3d0b51d0234acc8affd2211ac/docs/VALIDATION.md)
+
+</details>
+
 ## Frontend project
 
 ### [REEL · St4](https://github.com/nguyenhonggiang2407/St4)

@@ -51,12 +51,25 @@ Requires Node.js 24 or newer. Run `npm ci`, `npm run dev`, then open `http://127
 
 Verified on 3 December 2026: 25 native tests and 13 browser tests passed, along with eight asset checks and the recorded dependency audit. Five additional checks against GitHub Pages covered first use, viewing history, JSON backup/restore and CSV export, mobile layout and offline edits/reload. All 27 deployed files matched the canonical application build by SHA-256. The linked record preserves the environment, source revision, screenshots and remaining browser/device limitations; these results do not imply perpetual availability or server-side storage.
 
+## Desktop Java
+
+### [YangChat / Yang](https://github.com/nguyenhonggiang2407/Yang)
+
+Java 17 desktop chat using Swing and TCP sockets: one room, member list, up to 16 connected clients and manual reconnect. The server defaults to localhost. It has no authentication, TLS, persistent conversation history or cloud synchronization; the project demonstrates desktop networking and client/server behavior rather than a hosted website.
+
+[Source and setup](https://github.com/nguyenhonggiang2407/Yang) · [Demo Release 1.0.0](https://github.com/nguyenhonggiang2407/Yang/releases/tag/yangchat-v1.0.0) · [CI at application commit `56d2459`](https://github.com/nguyenhonggiang2407/Yang/actions/runs/47054433036) · [Verification and real captures](https://github.com/nguyenhonggiang2407/Yang/blob/2c1cce0137d7bab3d0b51d0234acc8affd2211ac/docs/VALIDATION.md)
+
+The prerelease provides an unsigned Windows x64 portable ZIP with its bundled Java runtime, and a separate JAR ZIP requiring Java 17+ desktop. Extract the full Windows package and open `YangChat.exe`, then start the server before connecting clients. To build from source, use JDK 17+ and Maven 3.9+, run `mvn verify`, then `java -jar target/YangChat.jar`. It is a local desktop download, without a public web/live chat service.
+
+Verified on 3 December 2026: all 18 tests passed without skips (15 TCP integration, two real Swing flows and one historical-file integrity test). The extracted Windows portable executable ran one server and three separate client processes; actual checks covered Vietnamese messages, member departure/rejoin and visible failure after the server stopped. The four public Release assets were downloaded and their checksums verified. [The immutable record](https://github.com/nguyenhonggiang2407/Yang/blob/2c1cce0137d7bab3d0b51d0234acc8affd2211ac/docs/VALIDATION.md) separates these checks from physical multi-machine LAN, native macOS/Linux installer and production messaging claims that were not tested.
+
+The existing Yang repository and historical coursework are retained; no duplicate repository was created. [Legacy source](https://github.com/nguyenhonggiang2407/Yang/blob/master/legacy/README.md) · [Architecture](https://github.com/nguyenhonggiang2407/Yang/blob/master/docs/ARCHITECTURE.md) · [MIT scope for new code](https://github.com/nguyenhonggiang2407/Yang/blob/master/LICENSE) · [Source/runtime notices](https://github.com/nguyenhonggiang2407/Yang/blob/master/THIRD_PARTY_NOTICES.md). The original authorship and NetBeans forms remain; bundled runtime licenses are separate.
+
 ## Earlier work and coursework
 
 | Repository | Context |
 | --- | --- |
 | [DTDD / YangCareer](https://github.com/nguyenhonggiang2407/DTDD) | FastAPI/SQLite CV and job-matching application derived from [TalentBridge](https://github.com/Trinhvhao/TalentBridge); original related project branches remain available. |
-| [Yang](https://github.com/nguyenhonggiang2407/Yang) | Java Swing TCP chat coursework using NetBeans / Ant. |
 | [Doanwebbangiayphp](https://github.com/nguyenhonggiang2407/Doanwebbangiayphp) | Legacy PHP/MySQL shoe-store coursework; security and database setup require review. |
 
 These repositories remain available as learning history. Their scope and limitations should be evaluated from their own documentation rather than treated as production experience.
