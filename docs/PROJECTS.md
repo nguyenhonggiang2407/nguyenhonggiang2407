@@ -26,6 +26,18 @@ YangSlots, YangDocs, YangQueue, YangData, YangHooks and YangLab were extracted f
 
 Open each repository for its own setup instructions, deployment links, media sources and verification record. Screenshots and recorded test results describe the documented environment and revision, not continuous availability.
 
+### PocketLedger: personal budgeting
+
+[Existing repository and setup](https://github.com/nguyenhonggiang2407/PocketLedger#chạy-ở-máy-cá-nhân) · [Verified source revision](https://github.com/nguyenhonggiang2407/PocketLedger/tree/d51f4ae06c75832c8edbb549b02b67d34ec8c7b1) · [Successful CI](https://github.com/nguyenhonggiang2407/PocketLedger/actions/runs/41666708368) · [Test record and limitations](https://github.com/nguyenhonggiang2407/PocketLedger/blob/main/docs/portfolio-verification.md)
+
+React, TypeScript, Express and SQLite application for income, expenses and category budgets. Account-scoped queries, integer USD cents, full-filter CSV export and transactional copying of budget limits into an empty month are implemented in this repository. It is an existing independent project, separate from the six DTDD extractions listed above.
+
+Requires Node.js 24 or newer. Run `npm ci` and `npm run dev`, then open `http://127.0.0.1:5174`. The repository documents `npm test`, `npm run build` and `npm run test:browser`; its recorded checks cover 19 API/logic tests and five browser tests. The exact source revision above still has successful CI when checked on 3 December 2026; those application tests were not rerun for this profile-only change.
+
+[Desktop screenshot](https://raw.githubusercontent.com/nguyenhonggiang2407/PocketLedger/d51f4ae06c75832c8edbb549b02b67d34ec8c7b1/docs/screenshots/budgets-desktop.png) · [Mobile screenshot](https://raw.githubusercontent.com/nguyenhonggiang2407/PocketLedger/d51f4ae06c75832c8edbb549b02b67d34ec8c7b1/docs/screenshots/budgets-mobile.png) · [MIT license](https://github.com/nguyenhonggiang2407/PocketLedger/blob/main/LICENSE)
+
+The screenshots show the running application with fictional local fixtures. The application currently uses USD; bank integration, currency conversion and recurring transactions are not implemented. The repository's Render Free demo uses temporary SQLite data; this review does not establish its current deployment SHA or a complete production workflow.
+
 ## Earlier work and coursework
 
 | Repository | Context |

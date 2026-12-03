@@ -47,6 +47,7 @@ The repository preserves the original DTDD branch history and credits its MIT re
 | **4. [YangRent](https://github.com/nguyenhonggiang2407/YangRent)** | React, FastAPI, SQLAlchemy, PostgreSQL / SQLite. Rental requests, backend role checks and record ownership. | [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Demo](https://yangrent-portfolio-demo.onrender.com/) |
 | **5. [CampusDesk](https://github.com/nguyenhonggiang2407/CampusDesk)** | React, TypeScript, Express, SQLite. Student/staff ticket workflows, private notes and version-based edit conflict checks. | [CI](https://github.com/nguyenhonggiang2407/CampusDesk/actions/workflows/ci.yml) · [Demo](https://giang-campusdesk.onrender.com) |
 | **6. [YangHooks](https://github.com/nguyenhonggiang2407/YangHooks)** | Node.js, SQLite. Local webhook lab with HMAC verification, replay checks, and signing key rotation. | [CI](https://github.com/nguyenhonggiang2407/YangHooks/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangHooks/blob/main/NOTICE.md) |
+| **7. [PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger)** | React, TypeScript, Express, SQLite. Personal income, expenses, category budgets and CSV export. Integer USD cents, account-scoped records and transactional budget copying. | [Setup](https://github.com/nguyenhonggiang2407/PocketLedger#chạy-ở-máy-cá-nhân) · [CI](https://github.com/nguyenhonggiang2407/PocketLedger/actions/runs/41666708368) · [Verification](https://github.com/nguyenhonggiang2407/PocketLedger/blob/main/docs/portfolio-verification.md) |
 
 Render demos can take time to start. Use fictional details because temporary H2 and SQLite data can reset. YangRent uses mock payments. The repositories document test coverage and the scope of the demos. [YangRent source and image credits](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/source-notice.md) · [YangHomestay image credits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/image-sources.md)
 
@@ -54,6 +55,15 @@ Render demos can take time to start. Use fictional details because temporary H2 
 <summary>RunwayStudio storefront screenshot</summary>
 
 [![RunwayStudio storefront showing demo products](https://raw.githubusercontent.com/nguyenhonggiang2407/RunwayStudio/main/docs/screenshots/home-desktop-1440.png)](https://github.com/nguyenhonggiang2407/RunwayStudio)
+
+</details>
+
+<details>
+<summary>PocketLedger budget workspace — real application screenshot</summary>
+
+[![PocketLedger desktop budget interface with fictional local test data](https://raw.githubusercontent.com/nguyenhonggiang2407/PocketLedger/d51f4ae06c75832c8edbb549b02b67d34ec8c7b1/docs/screenshots/budgets-desktop.png)](https://github.com/nguyenhonggiang2407/PocketLedger)
+
+Captured from the running local application, with fictional test data. The linked CI passed at `d51f4ae`; it does not establish the hosted demo's source revision. PocketLedger currently uses USD and has no bank integration, currency conversion or recurring transactions. [Mobile screenshot and provenance](docs/SCREENSHOTS.md) · [Project review](docs/PROJECTS.md#pocketledger-personal-budgeting)
 
 </details>
 
