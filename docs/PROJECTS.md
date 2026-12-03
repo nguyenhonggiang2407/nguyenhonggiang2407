@@ -51,6 +51,18 @@ Requires Node.js 24 or newer. Run `npm ci`, `npm run dev`, then open `http://127
 
 Verified on 3 December 2026: 25 native tests and 13 browser tests passed, along with eight asset checks and the recorded dependency audit. Five additional checks against GitHub Pages covered first use, viewing history, JSON backup/restore and CSV export, mobile layout and offline edits/reload. All 27 deployed files matched the canonical application build by SHA-256. The linked record preserves the environment, source revision, screenshots and remaining browser/device limitations; these results do not imply perpetual availability or server-side storage.
 
+## Android Java
+
+### [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate)
+
+Existing Java/XML/SQLite Android court-management app and separate Python/FastAPI cloud booking prototype. The checked download is **main 2.2.0-demo**, not the unmerged 2.3–2.5 upgrades. Offline and cloud schedules remain separate; banking payments are simulated/unintegrated.
+
+[APK demo Release](https://github.com/nguyenhonggiang2407/CourtMate/releases/tag/android-demo-2.2.0-20261203) · [CI at `bd2cb27`](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47061285822) · [Verification and actual capture](https://github.com/nguyenhonggiang2407/CourtMate/blob/b42b3c326435e5dd2f0d999e1e96af9b83c20a6a/docs/ANDROID_CI_RELEASE.md)
+
+Verified on 3 December 2026: 39 Android JVM unit tests, APK build/signature and 16 FastAPI tests passed in CI. All 16 API tests also passed on Windows after declaring timezone data. The CI APK installed on a fresh Android 15/API 35 x86_64 emulator and displayed first Admin setup. No account was created; no sign-in/checkout/cloud end-to-end, physical phone or Android instrumentation result is claimed.
+
+Download the APK and checksum from the Release; use a fresh test emulator/device, then create your own first Admin (no default credentials). The debug certificate may differ from another build, so upgrading an existing installation was not verified. Source builds retain Gradle 9.6/AGP 9.4.1 and require Java 25, `platforms;android-37.0` and build-tools 36.0.0. Existing history and draft branches are retained; no project-wide license was newly assigned.
+
 ## Desktop Java
 
 ### [YangChat / Yang](https://github.com/nguyenhonggiang2407/Yang)

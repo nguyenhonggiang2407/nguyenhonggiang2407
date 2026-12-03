@@ -51,6 +51,23 @@ The repository preserves the original DTDD branch history and credits its MIT re
 
 Render demos can take time to start. Use fictional details because temporary H2 and SQLite data can reset. YangRent uses mock payments. The repositories document test coverage and the scope of the demos. [YangRent source and image credits](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/source-notice.md) · [YangHomestay image credits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/image-sources.md)
 
+## Android Java project
+
+### [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate)
+
+Java/XML/SQLite Android court-management app with a separate Python/FastAPI booking API. The main 2.2.0 demo now has a checked APK: **39 Android unit tests and 16 API tests passed**. Installed and opened first-time Admin setup on an Android 15/API 35 emulator; sign-in, checkout and cloud end-to-end flows were not tested in this smoke run.
+
+[Download demo APK](https://github.com/nguyenhonggiang2407/CourtMate/releases/download/android-demo-2.2.0-20261203/CourtMate-2.2.0-demo-debug.apk) · [Release and installation guide](https://github.com/nguyenhonggiang2407/CourtMate/releases/tag/android-demo-2.2.0-20261203) · [CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47061285822) · [Scope and evidence](https://github.com/nguyenhonggiang2407/CourtMate/blob/main/docs/ANDROID_CI_RELEASE.md)
+
+<details>
+<summary>CourtMate — actual first launch on an isolated emulator</summary>
+
+<img src="https://raw.githubusercontent.com/nguyenhonggiang2407/CourtMate/b42b3c326435e5dd2f0d999e1e96af9b83c20a6a/docs/screenshots/android-first-launch-api35-20261203.jpg" width="300" alt="CourtMate first Admin setup running on an Android 15 emulator, with empty account fields">
+
+Unedited emulator capture; no account created or physical phone tested. Debug demo, with offline/cloud schedules still separate and no real banking integration. [Screenshot provenance](docs/SCREENSHOTS.md).
+
+</details>
+
 ## Desktop Java project
 
 ### [YangChat · Yang](https://github.com/nguyenhonggiang2407/Yang)
