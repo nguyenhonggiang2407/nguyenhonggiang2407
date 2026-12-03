@@ -21,6 +21,7 @@ YangSlots, YangDocs, YangQueue, YangData, YangHooks and YangLab were extracted f
 | [FORME](https://github.com/nguyenhonggiang2407/FORME) | Browser-local wardrobe, outfit builder, weekly planner and packing list. |
 | [ApplyFlow](https://github.com/nguyenhonggiang2407/ApplyFlow) | React, TypeScript, Express and SQLite internship application tracker. |
 | [PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger) | React, TypeScript, Express and SQLite personal budgeting application. |
+| [REEL / St4](https://github.com/nguyenhonggiang2407/St4) | JavaScript, HTML and CSS personal film watchlist and viewing journal; browser-local storage, JSON backup/restore and offline use after first load. |
 | [YangLingo](https://github.com/nguyenhonggiang2407/YangLingo) | PHP/MySQL vocabulary, spaced review and practice workspace. |
 | [YangLocal](https://github.com/nguyenhonggiang2407/YangLocal) | Hanoi city-guide study with a WordPress theme and plugin; fictional demo data. |
 
@@ -38,6 +39,18 @@ Requires Node.js 24 or newer. Run `npm ci` and `npm run dev`, then open `http://
 
 The screenshots show the running application with fictional local fixtures. The application currently uses USD; bank integration, currency conversion and recurring transactions are not implemented. The repository's Render Free demo uses temporary SQLite data; this review does not establish its current deployment SHA or a complete production workflow.
 
+### REEL: personal film journal in St4
+
+[Setup and features](https://github.com/nguyenhonggiang2407/St4#chạy-trên-máy) · [Architecture](https://github.com/nguyenhonggiang2407/St4/blob/main/docs/ARCHITECTURE.md) · [Verification](https://github.com/nguyenhonggiang2407/St4/blob/main/docs/VALIDATION.md) · [License scope](https://github.com/nguyenhonggiang2407/St4/blob/main/LICENSE) · [Media and font sources](https://github.com/nguyenhonggiang2407/St4/blob/main/docs/MEDIA.md) · [Preserved earlier interfaces](https://github.com/nguyenhonggiang2407/St4/blob/main/legacy/README.md)
+
+The existing St4 interface study has been developed into a personal watchlist and viewing journal. Film metadata, personal film ratings and dated repeat viewings are editable; filtering, JSON backup/restore, CSV summaries and local persistence support daily use. It remains a frontend application, without accounts, video playback, cloud synchronization or Java backend. Users should export JSON before clearing browser storage or changing devices.
+
+Requires Node.js 24 or newer. Run `npm ci`, `npm run dev`, then open `http://127.0.0.1:4177/`. The README separately documents a production build, preview, asset checks and browser tests. The original Git history and both documented historical interface snapshots remain preserved; the new MIT license does not retroactively license inherited material. Blender film frames and local fonts retain their documented CC BY and SIL OFL licenses.
+
+[Public app](https://nguyenhonggiang2407.github.io/St4/) · [CI at application commit `22375f9`](https://github.com/nguyenhonggiang2407/St4/actions/runs/47051821391) · [Immutable verification record](https://github.com/nguyenhonggiang2407/St4/blob/b1f0f580f98d9e2a7834241793787eddbabeaa21/docs/VALIDATION.md)
+
+Verified on 3 December 2026: 25 native tests and 13 browser tests passed, along with eight asset checks and the recorded dependency audit. Five additional checks against GitHub Pages covered first use, viewing history, JSON backup/restore and CSV export, mobile layout and offline edits/reload. All 27 deployed files matched the canonical application build by SHA-256. The linked record preserves the environment, source revision, screenshots and remaining browser/device limitations; these results do not imply perpetual availability or server-side storage.
+
 ## Earlier work and coursework
 
 | Repository | Context |
@@ -45,6 +58,5 @@ The screenshots show the running application with fictional local fixtures. The 
 | [DTDD / YangCareer](https://github.com/nguyenhonggiang2407/DTDD) | FastAPI/SQLite CV and job-matching application derived from [TalentBridge](https://github.com/Trinhvhao/TalentBridge); original related project branches remain available. |
 | [Yang](https://github.com/nguyenhonggiang2407/Yang) | Java Swing TCP chat coursework using NetBeans / Ant. |
 | [Doanwebbangiayphp](https://github.com/nguyenhonggiang2407/Doanwebbangiayphp) | Legacy PHP/MySQL shoe-store coursework; security and database setup require review. |
-| [St4](https://github.com/nguyenhonggiang2407/St4) | Static HTML/CSS/JavaScript movie-browsing interface study, without a streaming backend. |
 
 These repositories remain available as learning history. Their scope and limitations should be evaluated from their own documentation rather than treated as production experience.

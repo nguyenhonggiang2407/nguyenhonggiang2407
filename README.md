@@ -51,6 +51,25 @@ The repository preserves the original DTDD branch history and credits its MIT re
 
 Render demos can take time to start. Use fictional details because temporary H2 and SQLite data can reset. YangRent uses mock payments. The repositories document test coverage and the scope of the demos. [YangRent source and image credits](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/source-notice.md) · [YangHomestay image credits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/image-sources.md)
 
+## Frontend project
+
+### [REEL · St4](https://github.com/nguyenhonggiang2407/St4)
+
+Personal film watchlist and viewing journal built with JavaScript, HTML and CSS. Add films, record repeat viewings and personal ratings, search/filter the library, and back up or restore JSON. Data stays in the browser; offline support follows a complete first load. This is frontend work, without streaming or cloud synchronization.
+
+[Run locally and features](https://github.com/nguyenhonggiang2407/St4#chạy-trên-máy) · [Live app](https://nguyenhonggiang2407.github.io/St4/) · [CI](https://github.com/nguyenhonggiang2407/St4/actions/runs/47051821391) · [Verification](https://github.com/nguyenhonggiang2407/St4/blob/main/docs/VALIDATION.md) · [Preserved original interface](https://github.com/nguyenhonggiang2407/St4/blob/main/legacy/README.md) · [Media credits](https://github.com/nguyenhonggiang2407/St4/blob/main/docs/MEDIA.md)
+
+The existing St4 repository and its history are retained. New code has a scoped MIT license; the historical interface and external assets retain their original licensing status.
+
+<details>
+<summary>REEL — actual public app, empty personal library</summary>
+
+[![REEL personal film journal running on GitHub Pages with an empty library](https://raw.githubusercontent.com/nguyenhonggiang2407/St4/b1f0f580f98d9e2a7834241793787eddbabeaa21/docs/screenshots/reel/live-welcome-desktop.png)](https://nguyenhonggiang2407.github.io/St4/)
+
+Captured from the public app on 3 December 2026. The Spring film frame retains its credited CC BY 4.0 license; the library starts empty. [Screenshot provenance](docs/SCREENSHOTS.md) · [Recorded public checks](https://github.com/nguyenhonggiang2407/St4/blob/b1f0f580f98d9e2a7834241793787eddbabeaa21/docs/VALIDATION.md)
+
+</details>
+
 <details>
 <summary>RunwayStudio storefront screenshot</summary>
 
