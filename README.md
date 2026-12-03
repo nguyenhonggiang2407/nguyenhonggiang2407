@@ -26,7 +26,16 @@ The [Java migration is under review](https://github.com/nguyenhonggiang2407/Yang
 
 The [YangHomestay 2.0 interface is in Draft PR #7](https://github.com/nguyenhonggiang2407/YangHomestay/pull/7): responsive photos, accessible galleries, district-aware matching, and verified local booking flows. [Screenshots and scope](https://github.com/nguyenhonggiang2407/YangHomestay/blob/feature/immersive-web-animation/docs/screenshots/README.md) · [Test report](https://github.com/nguyenhonggiang2407/YangHomestay/blob/feature/immersive-web-animation/docs/TEST_REPORT.md). HelioHost received the PHP 2.0 release on 3 December 2026; [release identity](https://yanghomestay.helioho.st/release.json) records commit `8fd3506`. Catalog, room details, and gallery navigation were checked on the live site. The Java demo remains a separate release. [Latest application checks](https://github.com/nguyenhonggiang2407/YangHomestay/actions/runs/47005411725).
 
-A [native Java Android MVP is under review in PR #8](https://github.com/nguyenhonggiang2407/YangHomestay/pull/8): search, room photos, account favorites, nightly quotes, booking requests, and history. Separate APK flavors connect to HelioHost or Spring Boot. Both debug APKs build locally with 22 JUnit/Robolectric tests; physical-device and emulator acceptance are still pending. [Android source and build instructions](https://github.com/nguyenhonggiang2407/YangHomestay/tree/feature/android-java-20261203/android-app).
+A [native Java Android MVP is under review in PR #8](https://github.com/nguyenhonggiang2407/YangHomestay/pull/8): search, room photos, account favorites, nightly quotes, booking requests, and history. Separate APK flavors connect to HelioHost or Spring Boot. Both debug APKs build with 22 JUnit/Robolectric tests; guest catalog and room details were checked on an Android 15 emulator. Authenticated booking acceptance on devices is still pending. [Android source and build instructions](https://github.com/nguyenhonggiang2407/YangHomestay/tree/feature/android-java-20261203/android-app).
+
+<details>
+<summary>YangHomestay Android — actual emulator screenshot</summary>
+
+<img src="assets/yanghomestay-android-emulator.png" width="320" alt="YangHomestay Java Android app showing a room detail loaded from the HelioHost demo API on an Android 15 emulator" />
+
+Captured on 3 December 2026. Room photos are stock for portfolio data; no booking was created on the hosted database during this check.
+
+</details>
 
 ### 2. RunwayStudio
 
@@ -66,3 +75,5 @@ Render demos can take time to start. Use fictional details; demo data can reset 
 </details>
 
 [See other projects, coursework, and source history](docs/PROJECTS.md)
+
+[Prioritized development plan and acceptance criteria](docs/DEVELOPMENT_PLAN.md)
