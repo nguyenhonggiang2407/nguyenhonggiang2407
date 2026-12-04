@@ -1,0 +1,3 @@
+# Portfolio development rules
+
+Owner: Nguyễn Hồng Giang. Work from GLOBAL_PROGRESS.md, PROJECT_REGISTRY.md and GLOBAL_TASKS.md. Inspect current branch/PR and license before editing; never overwrite main, force push, or delete user data. Use feature branches, conventional commits, honest tests and draft PRs. Do not copy unlicensed source or third-party assets. Record original contributors and distinguish independent implementation. Do not add fake metrics, screenshots, commits, demos or test results. Use free resources only; no credentials in Git. Keep checkpoints per project and update central status after changes. Build/test/fix/retest before marking complete; continue feasible work within actual execution limits. No indefinite background execution assumed.

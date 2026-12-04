@@ -1,0 +1,79 @@
+# Project registry — 2026-12-04
+
+Source account: [Trinhvhao](https://github.com/Trinhvhao). Destination: [nguyenhonggiang2407](https://github.com/nguyenhonggiang2407). Both second pages were empty: 45 source and 23 destination repositories retrieved. All source repository metadata checked; only TalentBridge and ai-engineering-hub LICENSE files and selected READMEs were directly reviewed. No upstream code copied. "none" means no license reported by GitHub metadata, not definitive proof no license exists. NOASSERTION is unresolved. All mappings are preliminary, not claims of shared history.
+
+| Source | Language / type | License metadata | Candidate destination | Priority |
+|---|---|---|---|---|
+| [AspNetCore_SportStore](https://github.com/Trinhvhao/AspNetCore_SportStore) | JavaScript | none | RunwayStudio | P2 |
+| [TalentBridge](https://github.com/Trinhvhao/TalentBridge) | JavaScript / Python | MIT | ApplyFlow | P0 |
+| [SecureChat](https://github.com/Trinhvhao/SecureChat) | HTML / Python | none | Yang | P1 |
+| [Weather_App_Flutter](https://github.com/Trinhvhao/Weather_App_Flutter) | Dart | none | New independent project candidate | P3 |
+| [YOLO-Based-Drowsiness-Detection-System-for-Road-Safety](https://github.com/Trinhvhao/YOLO-Based-Drowsiness-Detection-System-for-Road-Safety) | Python | none | Independent research candidate | P3 |
+| [BigData-Realty-Trends](https://github.com/Trinhvhao/BigData-Realty-Trends) | Python | none | YangData | P2 |
+| [Trinhvhao](https://github.com/Trinhvhao/Trinhvhao) | Profile | none | Profile | Skip |
+| [n8n-rag-automation-chatbot](https://github.com/Trinhvhao/n8n-rag-automation-chatbot) | Workflow | none | YangHooks / YangQueue | P2 |
+| [mini_social_network](https://github.com/Trinhvhao/mini_social_network) | Java | none | Yang | P1 |
+| [awesome-n8n-templates](https://github.com/Trinhvhao/awesome-n8n-templates) | Fork | none | YangHooks | Reference only |
+| [EnglishWithUs](https://github.com/Trinhvhao/EnglishWithUs) | HTML | none | YangLingo | P2 |
+| [portifolio-3D](https://github.com/Trinhvhao/portifolio-3D) | Fork | none | Profile | Reference only |
+| [secure-file-transfer](https://github.com/Trinhvhao/secure-file-transfer) | HTML | none | Independent LAN transfer candidate | P1 |
+| [rag-chatbot-using-langchain](https://github.com/Trinhvhao/rag-chatbot-using-langchain) | Notebook | none | YangDocs | P1 |
+| [Digital_MarketPlace](https://github.com/Trinhvhao/Digital_MarketPlace) | TypeScript | none | RunwayStudio | P2 |
+| [PhoCLIP-Vietnamese-Finetune](https://github.com/Trinhvhao/PhoCLIP-Vietnamese-Finetune) | Notebook | none | Research candidate | P3 |
+| [BlockChain_RecordHealthcare](https://github.com/Trinhvhao/BlockChain_RecordHealthcare) | JavaScript | none | Independent research candidate; fictional data only | P3 |
+| [Solidity](https://github.com/Trinhvhao/Solidity) | Empty | none | None | Skip |
+| [portfolio](https://github.com/Trinhvhao/portfolio) | HTML | none | Profile | Skip duplicate |
+| [defi-staking-app-starter](https://github.com/Trinhvhao/defi-staking-app-starter) | Fork | none | None | Reference only |
+| [ai-engineering-hub](https://github.com/Trinhvhao/ai-engineering-hub) | Fork / tutorials | MIT | YangDocs / YangLab | Reference only |
+| [oop_java_project](https://github.com/Trinhvhao/oop_java_project) | Java | none | Java study | P3 |
+| [InteriorDesign](https://github.com/Trinhvhao/InteriorDesign) | HTML | none | FORME / design study | P3 |
+| [VueJS_sharedocs](https://github.com/Trinhvhao/VueJS_sharedocs) | Vue | none | YangDocs | P2 |
+| [Crush](https://github.com/Trinhvhao/Crush) | JavaScript / template | none | None | Skip |
+| [crush-love](https://github.com/Trinhvhao/crush-love) | CSS / fork | none | None | Skip |
+| [netflix-clone-using-react](https://github.com/Trinhvhao/netflix-clone-using-react) | Fork | none | St4 | Skip duplicate |
+| [human-resource-management](https://github.com/Trinhvhao/human-resource-management) | TypeScript | none | Independent HR workflow candidate | P2 |
+| [Chill](https://github.com/Trinhvhao/Chill) | JavaScript | none | Scope not verified | P3 |
+| [sentiment-analysis-vietnamese-customer-feedback](https://github.com/Trinhvhao/sentiment-analysis-vietnamese-customer-feedback) | Empty | none | YangData research idea | Skip empty |
+| [low-resolution-license-plate-recognition](https://github.com/Trinhvhao/low-resolution-license-plate-recognition) | Python | none | Independent research candidate | P3 |
+| [ticket-management-system](https://github.com/Trinhvhao/ticket-management-system) | TypeScript | none | CampusDesk | P1 |
+| [happy-birthday](https://github.com/Trinhvhao/happy-birthday) | JavaScript | none | None | Skip |
+| [SmartParking](https://github.com/Trinhvhao/SmartParking) | TypeScript | none | YangSlots | P2 |
+| [event-management](https://github.com/Trinhvhao/event-management) | TypeScript | none | YangSlots / CourtMate | P2 |
+| [auto-lyrics-align](https://github.com/Trinhvhao/auto-lyrics-align) | HTML | none | Independent media tool candidate | P3 |
+| [portfolio-minimal](https://github.com/Trinhvhao/portfolio-minimal) | TypeScript | none | Profile | Skip duplicate |
+| [TravelGPT](https://github.com/Trinhvhao/TravelGPT) | TypeScript | none | YangAtlas | P2 |
+| [Portfolio-ex](https://github.com/Trinhvhao/Portfolio-ex) | Fork | none | Profile | Skip duplicate |
+| [secure-pharma](https://github.com/Trinhvhao/secure-pharma) | JavaScript | none | Independent inventory candidate | P3 |
+| [Cybersage-Portfolio](https://github.com/Trinhvhao/Cybersage-Portfolio) | TypeScript | NOASSERTION | Profile | Reference only |
+| [AayushBharti](https://github.com/Trinhvhao/AayushBharti) | Fork / profile | none | Profile | Skip duplicate |
+| [web14crew-nextjs-main](https://github.com/Trinhvhao/web14crew-nextjs-main) | TypeScript | none | Scope not verified | P3 |
+| [happy-hh](https://github.com/Trinhvhao/happy-hh) | JavaScript | none | Scope not verified | P3 |
+| [hacom-galaxy](https://github.com/Trinhvhao/hacom-galaxy) | CSS | none | RunwayStudio | P3 |
+
+## Destination inventory
+
+- [DTDD](https://github.com/nguyenhonggiang2407/DTDD)
+- [Yang](https://github.com/nguyenhonggiang2407/Yang)
+- [Doanwebbangiayphp](https://github.com/nguyenhonggiang2407/Doanwebbangiayphp)
+- [St4](https://github.com/nguyenhonggiang2407/St4)
+- [YangHomestay](https://github.com/nguyenhonggiang2407/YangHomestay)
+- [YangRent](https://github.com/nguyenhonggiang2407/YangRent)
+- [YangLingo](https://github.com/nguyenhonggiang2407/YangLingo)
+- [ApplyFlow](https://github.com/nguyenhonggiang2407/ApplyFlow)
+- [CampusDesk](https://github.com/nguyenhonggiang2407/CampusDesk)
+- [PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger)
+- [YangLocal](https://github.com/nguyenhonggiang2407/YangLocal)
+- [nguyenhonggiang2407](https://github.com/nguyenhonggiang2407/nguyenhonggiang2407)
+- [RunwayStudio](https://github.com/nguyenhonggiang2407/RunwayStudio)
+- [FORME](https://github.com/nguyenhonggiang2407/FORME)
+- [YangDocs](https://github.com/nguyenhonggiang2407/YangDocs)
+- [YangSlots](https://github.com/nguyenhonggiang2407/YangSlots)
+- [YangQueue](https://github.com/nguyenhonggiang2407/YangQueue)
+- [YangData](https://github.com/nguyenhonggiang2407/YangData)
+- [YangHooks](https://github.com/nguyenhonggiang2407/YangHooks)
+- [YangLab](https://github.com/nguyenhonggiang2407/YangLab)
+- [YangAtlas](https://github.com/nguyenhonggiang2407/YangAtlas)
+- [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate)
+- [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft)
+
+DeskCraft is empty by reported size. Project details not independently audited are pending: stack, source lineage, current features, CI, security, deployment, roadmap. Never infer status from repository name. Existing profile catalog: [PROJECTS.md](docs/PROJECTS.md).
