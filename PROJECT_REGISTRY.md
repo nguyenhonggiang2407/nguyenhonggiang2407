@@ -77,3 +77,14 @@ Source account: [Trinhvhao](https://github.com/Trinhvhao). Destination: [nguyenh
 - [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft)
 
 DeskCraft is empty by reported size. Project details not independently audited are pending: stack, source lineage, current features, CI, security, deployment, roadmap. Never infer status from repository name. Existing profile catalog: [PROJECTS.md](docs/PROJECTS.md).
+
+## Session 01 — implemented feature registry
+
+| Project | Feature and branch | Commit | Draft PR | CI evidence |
+|---|---|---|---|---|
+| ApplyFlow | Browser-only skill matching with explicit lists, no AI service or persistence; `feat/skill-gap-20261204` | `12d71035a6be59d2af70d50852f0e16c89e6d114` | [#3](https://github.com/nguyenhonggiang2407/ApplyFlow/pull/3) | [30 API/unit + 4 browser; build, format and Docker persistence passed](https://github.com/nguyenhonggiang2407/ApplyFlow/actions/runs/47337198291) |
+| CampusDesk | Priority and due-date queue filters, scoped by user permissions; responsive filter layout; `feat/queue-triage-20261204` | `89123dd342d2bf327710fc3c9ed2e493ec6ea7cf` | [#5](https://github.com/nguyenhonggiang2407/CampusDesk/pull/5) | [29 API/unit + 8 browser; build, format and non-root Docker persistence passed](https://github.com/nguyenhonggiang2407/CampusDesk/actions/runs/47338443053) |
+| Yang | Manual UTF-8 export of visible chat transcript; create-new only, no overwrite; `feat/yangchat-transcript-20261204` | `6edc8bf2f77580f39dd023d926d7ace53c7ced61` | [#2](https://github.com/nguyenhonggiang2407/Yang/pull/2) | [19 Maven tests passed; Java 17 ZIP built](https://github.com/nguyenhonggiang2407/Yang/actions/runs/47337760716) |
+| YangDocs | Document-scoped search and Markdown export, combined with pinned filter and workspace ownership; `feat/document-scope-20261204` | `335c7f3b616bc2ed608795869f52d150ee4bbffe` | [#2](https://github.com/nguyenhonggiang2407/YangDocs/pull/2) | [29 API + 4 browser passed (one warning each); pip check, Ruff check/format passed](https://github.com/nguyenhonggiang2407/YangDocs/actions/runs/47338364586) |
+
+Source context: ticket-management-system README describes Next.js/NestJS/PostgreSQL and SLA/RBAC; mini_social_network describes JavaFX/Java 17/SQLite/Maven and displays an MIT badge, but metadata reports no license and root listing has no LICENSE, so reuse remains unverified; rag-chatbot-using-langchain describes FastAPI/LangChain/Streamlit. All four changes above were independent improvements to existing destination code, not source forks. Source license and attribution must be rechecked before any future reuse. Current status is CI-verified draft, not released.
