@@ -13,3 +13,14 @@
 - [ ] Full remaining source README, tree, code, license and asset provenance audit.
 - [ ] Next candidate: YangLingo; inspect current code and independent improvement opportunity.
 - [ ] Evaluate full projects against the requested 100-point rubric with performance/security evidence.
+
+## Session 02
+
+- [x] Read checkpoint and verify previous four draft PR heads.
+- [x] YangLingo: bound new SRS intervals and verify PHP 8.0/8.4 logic CI.
+- [x] YangSlots: shared occupancy grid and randomized equivalence tests; CI green.
+- [x] YangData: stable pagination and suffix filtering with saved report/browser acceptance; CI green.
+- [ ] YangDocs container trigger added; check actual new-head CI (none returned yet).
+- [ ] YangLingo DB/browser, YangSlots measured benchmark and YangChat direct chooser acceptance.
+- [ ] RunwayStudio inherited asset/licensing audit before new distribution.
+- [ ] YangHooks, YangQueue and remaining eligible projects.

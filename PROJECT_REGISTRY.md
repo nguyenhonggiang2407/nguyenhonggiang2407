@@ -88,3 +88,13 @@ DeskCraft is empty by reported size. Project details not independently audited a
 | YangDocs | Document-scoped search and Markdown export, combined with pinned filter and workspace ownership; `feat/document-scope-20261204` | `335c7f3b616bc2ed608795869f52d150ee4bbffe` | [#2](https://github.com/nguyenhonggiang2407/YangDocs/pull/2) | [29 API + 4 browser passed (one warning each); pip check, Ruff check/format passed](https://github.com/nguyenhonggiang2407/YangDocs/actions/runs/47338364586) |
 
 Source context: ticket-management-system README describes Next.js/NestJS/PostgreSQL and SLA/RBAC; mini_social_network describes JavaFX/Java 17/SQLite/Maven and displays an MIT badge, but metadata reports no license and root listing has no LICENSE, so reuse remains unverified; rag-chatbot-using-langchain describes FastAPI/LangChain/Streamlit. All four changes above were independent improvements to existing destination code, not source forks. Source license and attribution must be rechecked before any future reuse. Current status is CI-verified draft, not released.
+
+## Session 02 — implemented feature registry
+
+| Project | Feature / limits | Commit | Draft PR | CI |
+|---|---|---|---|---|
+| YangLingo | 365-day cap for new SRS intervals; no date migration, DB/browser checks pending; `feat/srs-bounds-ci-20261204` | `5af3e7180793c42807b267b28b00af92f346db86` | [#1](https://github.com/nguyenhonggiang2407/YangLingo/pull/1) | [Both PHP 8.0/8.4 jobs green: 63 PHP syntax checks per job, 21 SRS assertions, adaptive test and JS syntax](https://github.com/nguyenhonggiang2407/YangLingo/actions/runs/47343528289) |
+| YangSlots | Shared quarter-hour capacity grid and exact fallback; 500 seeded equivalence schedules; no speed benchmark; `feat/availability-grid-20261204` | `fcca4c0c3c89464c0d0b79a7b3b74393319e4fc4` | [#6](https://github.com/nguyenhonggiang2407/YangSlots/pull/6) | [26 Java + 7 browser passed; Maven, formatting and Docker passed](https://github.com/nguyenhonggiang2407/YangSlots/actions/runs/47343805494) |
+| YangData | Stable pagination ties and literal suffix filter; mobile saved report/export acceptance; `feat/stable-pages-suffix-20261204` | `43fdcd32ed3d61844a05f33c61adbdead988fb74` | [#2](https://github.com/nguyenhonggiang2407/YangData/pull/2) | [38 API/unit + 7 browser passed; CI formatting step and Docker smoke passed](https://github.com/nguyenhonggiang2407/YangData/actions/runs/47344116049) |
+
+RunwayStudio: inherited rights unresolved per current README/ATTRIBUTION; no new release or assets copied. YangDocs new workflow trigger not yet verified. Source license metadata and remaining source audit unchanged.

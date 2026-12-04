@@ -13,3 +13,15 @@ All four listed CI runs concluded success. CampusDesk iterations corrected forma
 
 ## Resume
 Check actual remote PR/branch and latest CI first. Review the four draft diffs; add GUI acceptance for Yang transcript export and container check for YangDocs. Verify deployment revisions and demo isolation before release. Next independent implementation candidate YangLingo, then other P1/P2 entries in MASTER_ROADMAP; check license and source provenance first. Full product 100-point scoring and complete source-code audit remain pending. No background process is running.
+
+## Session 02 — 2026-12-04
+
+| Project | Feature / limits | Commit | Draft PR | CI |
+|---|---|---|---|---|
+| YangLingo | 365-day cap for new SRS intervals; no date migration, DB/browser checks pending; `feat/srs-bounds-ci-20261204` | `5af3e7180793c42807b267b28b00af92f346db86` | [#1](https://github.com/nguyenhonggiang2407/YangLingo/pull/1) | [Both PHP 8.0/8.4 jobs green: 63 PHP syntax checks per job, 21 SRS assertions, adaptive test and JS syntax](https://github.com/nguyenhonggiang2407/YangLingo/actions/runs/47343528289) |
+| YangSlots | Shared quarter-hour capacity grid and exact fallback; 500 seeded equivalence schedules; no speed benchmark; `feat/availability-grid-20261204` | `fcca4c0c3c89464c0d0b79a7b3b74393319e4fc4` | [#6](https://github.com/nguyenhonggiang2407/YangSlots/pull/6) | [26 Java + 7 browser passed; Maven, formatting and Docker passed](https://github.com/nguyenhonggiang2407/YangSlots/actions/runs/47343805494) |
+| YangData | Stable pagination ties and literal suffix filter; mobile saved report/export acceptance; `feat/stable-pages-suffix-20261204` | `43fdcd32ed3d61844a05f33c61adbdead988fb74` | [#2](https://github.com/nguyenhonggiang2407/YangData/pull/2) | [38 API/unit + 7 browser passed; CI formatting step and Docker smoke passed](https://github.com/nguyenhonggiang2407/YangData/actions/runs/47344116049) |
+
+Three new application feature drafts passed their stated CI scopes. Previous four PRs were confirmed open and unchanged at session start. YangDocs PR #2 subsequently received CI trigger change at 65c0006a7a1560766d9f8b90ffb09a107b60a229; no run for that new SHA was returned at last check, so container and latest head are NOT verified; previous 29+4 result belongs to 335c7f3b616bc2ed608795869f52d150ee4bbffe. RunwayStudio README states inherited media/license rights are unresolved; defer expansion or republication of those assets pending audit. All changes independent; no new deployment, merge, paid services, or demo credential changes.
+
+Next: inspect YangDocs workflow status, YangChat chooser acceptance, YangHooks implementation opportunity, YangQueue and other registry entries. Perform full source/license/asset audits and rubric reviews before releasing. No background agent is running.
