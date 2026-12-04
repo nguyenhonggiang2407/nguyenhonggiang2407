@@ -1,12 +1,12 @@
 {
   "owner": "nguyenhonggiang2407",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "repositories": [
     {
       "name": "ApplyFlow",
       "language": "TypeScript",
       "homepage": "https://giang-applyflow.onrender.com",
-      "size": 622,
+      "size": 648,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/ApplyFlow"
@@ -24,7 +24,7 @@
       "name": "CourtMate",
       "language": "Java",
       "homepage": null,
-      "size": 715,
+      "size": 817,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/CourtMate"
@@ -60,7 +60,7 @@
       "name": "nguyenhonggiang2407",
       "language": "JavaScript",
       "homepage": null,
-      "size": 1446,
+      "size": 1881,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/nguyenhonggiang2407"
@@ -78,16 +78,16 @@
       "name": "RunwayStudio",
       "language": "Java",
       "homepage": "https://runwaystudio-portfolio-demo.onrender.com",
-      "size": 59615,
+      "size": 60072,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/RunwayStudio"
     },
     {
       "name": "St4",
-      "language": "HTML",
-      "homepage": null,
-      "size": 432,
+      "language": "JavaScript",
+      "homepage": "https://nguyenhonggiang2407.github.io/St4/",
+      "size": 4680,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/St4"
@@ -95,8 +95,8 @@
     {
       "name": "Yang",
       "language": "Java",
-      "homepage": null,
-      "size": 31,
+      "homepage": "https://github.com/nguyenhonggiang2407/Yang/releases/tag/yangchat-v1.0.0",
+      "size": 308,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/Yang"
@@ -132,7 +132,7 @@
       "name": "YangHomestay",
       "language": "PHP",
       "homepage": "https://yanghomestay.helioho.st/",
-      "size": 93441,
+      "size": 93939,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangHomestay"
