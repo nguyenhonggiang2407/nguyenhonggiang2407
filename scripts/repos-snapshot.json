@@ -1,12 +1,12 @@
 {
   "owner": "nguyenhonggiang2407",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "repositories": [
     {
       "name": "ApplyFlow",
       "language": "TypeScript",
       "homepage": "https://giang-applyflow.onrender.com",
-      "size": 648,
+      "size": 666,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/ApplyFlow"
@@ -15,7 +15,7 @@
       "name": "CampusDesk",
       "language": "TypeScript",
       "homepage": "https://giang-campusdesk.onrender.com",
-      "size": 1234,
+      "size": 1328,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/CampusDesk"
@@ -24,10 +24,19 @@
       "name": "CourtMate",
       "language": "Java",
       "homepage": null,
-      "size": 817,
+      "size": 832,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/CourtMate"
+    },
+    {
+      "name": "DeskCraft",
+      "language": "TypeScript",
+      "homepage": "https://nguyenhonggiang2407.github.io/DeskCraft/",
+      "size": 544,
+      "fork": false,
+      "private": false,
+      "html_url": "https://github.com/nguyenhonggiang2407/DeskCraft"
     },
     {
       "name": "Doanwebbangiayphp",
@@ -60,7 +69,7 @@
       "name": "nguyenhonggiang2407",
       "language": "JavaScript",
       "homepage": null,
-      "size": 1881,
+      "size": 1920,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/nguyenhonggiang2407"
@@ -96,7 +105,7 @@
       "name": "Yang",
       "language": "Java",
       "homepage": "https://github.com/nguyenhonggiang2407/Yang/releases/tag/yangchat-v1.0.0",
-      "size": 308,
+      "size": 321,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/Yang"
@@ -105,7 +114,7 @@
       "name": "YangAtlas",
       "language": "JavaScript",
       "homepage": "https://nguyenhonggiang2407.github.io/YangAtlas/",
-      "size": 8015,
+      "size": 8076,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangAtlas"
@@ -114,7 +123,7 @@
       "name": "YangData",
       "language": "JavaScript",
       "homepage": null,
-      "size": 1876,
+      "size": 1906,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangData"
@@ -123,7 +132,7 @@
       "name": "YangDocs",
       "language": "Python",
       "homepage": null,
-      "size": 2121,
+      "size": 2183,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangDocs"
@@ -141,7 +150,7 @@
       "name": "YangHooks",
       "language": "JavaScript",
       "homepage": null,
-      "size": 2474,
+      "size": 2511,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangHooks"
@@ -159,7 +168,7 @@
       "name": "YangLingo",
       "language": "PHP",
       "homepage": "https://yangcute.helioho.st/",
-      "size": 2705,
+      "size": 2724,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangLingo"
@@ -177,7 +186,7 @@
       "name": "YangQueue",
       "language": "JavaScript",
       "homepage": null,
-      "size": 1556,
+      "size": 1945,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangQueue"
@@ -195,7 +204,7 @@
       "name": "YangSlots",
       "language": "Java",
       "homepage": null,
-      "size": 4713,
+      "size": 4715,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangSlots"
