@@ -24,3 +24,12 @@
 - [ ] YangLingo DB/browser, YangSlots measured benchmark and YangChat direct chooser acceptance.
 - [ ] RunwayStudio inherited asset/licensing audit before new distribution.
 - [ ] YangHooks, YangQueue and remaining eligible projects.
+
+## Session 03
+
+- [x] YangHooks metadata export + owner scope, mobile acceptance, CI.
+- [x] YangQueue CSV/JSON integrity + real worker download, CI.
+- [x] YangAtlas payer/category breakdown + domain/CRUD/offline browser suite, CI.
+- [ ] YangDocs current-head CI and container verification (no new run available, dispatch not exposed).
+- [ ] Review CourtMate, PocketLedger, YangLab scope and licensing; select nonduplicative improvements.
+- [ ] Prior outstanding GUI/DB checks, asset rights, deployment verification and release rubric.

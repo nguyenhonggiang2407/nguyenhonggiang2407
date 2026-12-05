@@ -98,3 +98,13 @@ Source context: ticket-management-system README describes Next.js/NestJS/Postgre
 | YangData | Stable pagination ties and literal suffix filter; mobile saved report/export acceptance; `feat/stable-pages-suffix-20261204` | `43fdcd32ed3d61844a05f33c61adbdead988fb74` | [#2](https://github.com/nguyenhonggiang2407/YangData/pull/2) | [38 API/unit + 7 browser passed; CI formatting step and Docker smoke passed](https://github.com/nguyenhonggiang2407/YangData/actions/runs/47344116049) |
 
 RunwayStudio: inherited rights unresolved per current README/ATTRIBUTION; no new release or assets copied. YangDocs new workflow trigger not yet verified. Source license metadata and remaining source audit unchanged.
+
+## Session 03 — implemented feature registry
+
+| Project | Feature / limits | Commit | Draft PR | CI |
+|---|---|---|---|---|
+| YangHooks | Owner-scoped metadata-only JSON export, no payload/header/preview/checksum/client identifiers; not anonymization; `feat/metadata-export-20261205` | `dcde1c3c8a55e014f8dfdb202daf989e0861aa82` | [#3](https://github.com/nguyenhonggiang2407/YangHooks/pull/3) | [23 API/unit + 5 browser passed; Docker smoke passed](https://github.com/nguyenhonggiang2407/YangHooks/actions/runs/47461001354) |
+| YangQueue | Whitespace/full-width CSV formula protection, recursive finite JSON number validation; not universal spreadsheet safety; `feat/export-data-integrity-20261205` | `522015da02eb939e26763df08f4d50812d5fd8cf` | [#3](https://github.com/nguyenhonggiang2407/YangQueue/pull/3) | [36 API/unit + 5 browser passed; real worker/checksum and Docker smoke passed](https://github.com/nguyenhonggiang2407/YangQueue/actions/runs/47461112577) |
+| YangAtlas | Actual-expense category and payer totals, NFC name grouping, unknown payer separate; no debt inference or schema change; `feat/expense-breakdown-20261205` | `1955fb56af6712374f3d596ec5135872b86fee52` | [#2](https://github.com/nguyenhonggiang2407/YangAtlas/pull/2) | [51 native + 21 browser passed; assets and build passed; Pages publishing skipped](https://github.com/nguyenhonggiang2407/YangAtlas/actions/runs/47461257523) |
+
+Next inspected metadata: CourtMate (license not reported), PocketLedger (MIT), YangLab (MIT). No source reuse authorized by metadata alone.
