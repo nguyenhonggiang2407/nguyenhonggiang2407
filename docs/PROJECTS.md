@@ -77,6 +77,14 @@ Verified on 3 December 2026: all 18 tests passed without skips (15 TCP integrati
 
 The existing Yang repository and historical coursework are retained; no duplicate repository was created. [Legacy source](https://github.com/nguyenhonggiang2407/Yang/blob/master/legacy/README.md) · [Architecture](https://github.com/nguyenhonggiang2407/Yang/blob/master/docs/ARCHITECTURE.md) · [MIT scope for new code](https://github.com/nguyenhonggiang2407/Yang/blob/master/LICENSE) · [Source/runtime notices](https://github.com/nguyenhonggiang2407/Yang/blob/master/THIRD_PARTY_NOTICES.md). The original authorship and NetBeans forms remain; bundled runtime licenses are separate.
 
+## DeskCraft — 2D workspace planner
+
+[Repository](https://github.com/nguyenhonggiang2407/DeskCraft) · [Live app](https://nguyenhonggiang2407.github.io/DeskCraft/) · [Acceptance](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/VERIFICATION.md)
+
+React/TypeScript/SVG application with two templates, a five-type object library, pointer/touch drag, grid snapping, symmetric resize and rotation handles. Placement warnings use rotated rectangle footprints. Immutable snapshots give one undo step per completed gesture; validated localStorage/JSON persistence reports errors and retains the current layout when imports fail. PNG export produces a real 2000×1280 image without editor handles.
+
+The recorded checks cover 14 unit tests and 20 Chromium cases across desktop 1440 and emulated mobile 390/360, including keyboard, reduced motion, focus, actual downloaded JSON/PNG contents and reload. This supports frontend/state/interaction experience; it is not a backend, physical room measurement or cloud-collaboration claim. Original SVG furniture and application code are MIT; dependency notices ship with the app. No photo/CDN asset is needed.
+
 ## Earlier work and coursework
 
 | Repository | Context |

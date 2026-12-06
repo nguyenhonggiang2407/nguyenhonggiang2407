@@ -87,7 +87,24 @@ Unedited native capture from the extracted portable app, using fictional local n
 
 </details>
 
-## Frontend project
+## Frontend projects
+
+### [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft)
+
+A browser-local 2D workspace planner built with React, TypeScript and SVG. Two editable layouts, furniture library, direct pointer/touch movement, resize/rotation handles, grid snapping, placement warnings, undo/redo, JSON backups and PNG export. Mobile library/inspector drawers support keyboard focus and reduced motion.
+
+[Live app](https://nguyenhonggiang2407.github.io/DeskCraft/) · [Source and local setup](https://github.com/nguyenhonggiang2407/DeskCraft) · [CI](https://github.com/nguyenhonggiang2407/DeskCraft/actions/runs/47667497174) · [Verification](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/VERIFICATION.md)
+
+14 unit tests and 20 Chromium acceptance cases cover geometry, import/storage/history and actual desktop/emulated-touch interactions. It is illustrative 2D planning in pixels, without a Java backend, physical measurements, accounts or cloud sync. Layouts stay in the browser; JSON is the portable backup.
+
+<details>
+<summary>DeskCraft — actual running application</summary>
+
+[![DeskCraft workspace with original SVG furniture, captured from the running app](https://raw.githubusercontent.com/nguyenhonggiang2407/DeskCraft/e5b925c4020daf057e471ff46582b7c1bd549b5e/docs/screenshots/deskcraft-desktop.png)](https://nguyenhonggiang2407.github.io/DeskCraft/)
+
+Captured locally by Playwright on 6 December 2026; no generated mockup or product photograph. [Mobile capture and source notices](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/THIRD_PARTY.md).
+
+</details>
 
 ### [REEL · St4](https://github.com/nguyenhonggiang2407/St4)
 
