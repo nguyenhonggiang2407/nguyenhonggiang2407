@@ -2,7 +2,7 @@
 
 Final-year IT student in **Hanoi, Vietnam**, looking for a **part-time Java Backend or Full-stack internship**. I work with Java, Spring Boot, REST APIs and SQL, and use TypeScript and React for web interfaces.
 
-[Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [Project catalog](docs/PROJECTS.md)
+[Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [Project catalog](docs/PROJECTS.md) · [Java practice plan](docs/JAVA_BACKEND_30_DAY_PRACTICE.md)
 
 ## Featured projects
 
@@ -20,6 +20,8 @@ Six-person pickleball court management project. My assigned work was SQLite and 
 
 [APK and setup](https://github.com/nguyenhonggiang2407/CourtMate/releases/tag/android-demo-2.2.0-20261203) · [CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47061285822) · [Verification scope](https://github.com/nguyenhonggiang2407/CourtMate/blob/main/docs/ANDROID_CI_RELEASE.md)
 
+A subsequent [webhook buffering fix](https://github.com/nguyenhonggiang2407/CourtMate/pull/6) was merged on 7 December 2026 after [API and Android CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47344173020) passed. The previously published APK is unchanged; no new banking integration or release is claimed.
+
 ### 3. [YangSlots](https://github.com/nguyenhonggiang2407/YangSlots) · Java, Spring Boot, JDBC, H2
 
 Resource reservations with five-minute holds. An integration test submits 20 requests for four places and checks for four successful holds, 16 conflicts and four stored reservations. For a reliable walkthrough, run locally, load the sample schedule, and hold the 10:00 slot in Phòng họp Lotus. The hosted booking page opened after a cold start on 7 December; a hosted hold was not tested.
@@ -30,7 +32,7 @@ Resource reservations with five-minute holds. An integration test submits 20 req
 
 Hanoi homestay booking with server-side prices and availability checks. The PostgreSQL booking function locks the unit before checking overlaps and writing nightly prices. The published PHP architecture is distinct from the [Java Android client under review](https://github.com/nguyenhonggiang2407/YangHomestay/pull/8); local checks do not establish authenticated booking on the hosted PHP app.
 
-[Architecture](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verified local checks](https://github.com/nguyenhonggiang2407/YangHomestay/actions/runs/42628541499) · [Limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md)
+[Architecture](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verified local checks](https://github.com/nguyenhonggiang2407/YangHomestay/actions/runs/42628541499) · [Limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Hosted guest catalog](https://yanghomestay.helioho.st/)
 
 ### 5. [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft) · React, TypeScript, SVG
 
@@ -42,7 +44,7 @@ A 2D workspace planner with drag, keyboard controls, undo/redo and JSON/PNG expo
 
 Rental listings and reservation requests with server-side role and ownership checks. The local SQLite integration test covers two competing holds for one room. Payments are simulated; SQLite test results do not establish PostgreSQL production behavior.
 
-[Ownership and setup](https://github.com/nguyenhonggiang2407/YangRent) · [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Verification](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/verification.md)
+[Ownership and setup](https://github.com/nguyenhonggiang2407/YangRent) · [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Verification](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/verification.md) · [Hosted guest catalog](https://yangrent-portfolio-demo.onrender.com/)
 
 ## Other backend and full-stack work
 
