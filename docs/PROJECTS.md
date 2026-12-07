@@ -1,6 +1,6 @@
 # More projects and source history
 
-The [profile README](../README.md#featured-projects) starts with YangHomestay, followed by RunwayStudio and YangSlots for Java backend work. This catalog covers other projects, coursework, and source history.
+The [profile README](../README.md#featured-projects) leads with RunwayStudio, CourtMate and YangSlots, followed by YangHomestay, DeskCraft and YangRent. This catalog covers other projects, coursework, and source history.
 
 ## Backend companions
 
