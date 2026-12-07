@@ -1,72 +1,52 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Nguyễn Hồng Giang — Java Backend / Full-stack Intern · Hanoi, Vietnam" />
-</p>
+# Nguyễn Hồng Giang
 
-# Hi, I'm Nguyễn Hồng Giang
+Final-year IT student in **Hanoi, Vietnam**, looking for a **part-time Java Backend or Full-stack internship**. I work with Java, Spring Boot, REST APIs and SQL, and use TypeScript and React for web interfaces.
 
-I'm an IT student in **Hanoi, Vietnam**, seeking a **part-time Java Backend / Full-stack internship**. I work with **Java 17, Spring Boot, REST APIs, and SQL**.
-
-**YangHomestay** is my main project. **RunwayStudio** and **YangSlots** show how I work with checkout and reservation transactions in Java.
-
-[Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [More projects](docs/PROJECTS.md)
+[Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [Project catalog](docs/PROJECTS.md)
 
 ## Featured projects
 
-### 1. YangHomestay
+If you have five minutes, start with **RunwayStudio** for transactional checkout or **YangSlots** for concurrency tests. The last two projects complement the Java work with frontend interaction and full-stack authorization.
 
-Hanoi homestay booking with availability by date, server-side pricing, and booking history. PostgreSQL locks the unit when accepting a booking, rechecks availability, and stores the price of each night at the time of booking.
+### 1. [RunwayStudio](https://github.com/nguyenhonggiang2407/RunwayStudio) · Java, Spring Boot, MySQL
 
-PHP · JavaScript · Supabase PostgreSQL
+An inherited fashion storefront extended with checkout and inventory safeguards. The backend locks inventory rows and writes the order, stock changes and history in one transaction. MySQL tests cover the last item, request retries and restoring stock after cancellation.
 
-[Repository](https://github.com/nguyenhonggiang2407/YangHomestay) · [Booking walkthrough](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verification and limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Demo](https://yanghomestay.helioho.st/)
+[Checkout architecture](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ARCHITECTURE.md) · [MySQL tests](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/src/test/java/vn/runway/store/MySqlAcceptanceIT.java) · [CI](https://github.com/nguyenhonggiang2407/RunwayStudio/actions/runs/42038940707) · [Source and media rights](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md)
 
-### 2. RunwayStudio
+### 2. [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate) · Android Java, SQLite, FastAPI
 
-Fashion storefront with a private wardrobe and cash-on-delivery checkout. The backend locks inventory rows before writing the order, inventory changes, and order history in one transaction. MySQL acceptance tests cover buyers competing for the last item, checkout retries, and stock restoration after cancellation.
+Six-person pickleball court management project. My assigned work was SQLite and data handling. The **2.2.0 demo** passed 39 Android unit tests and 16 backend tests; Android 15 emulator verification covered installation and first setup, not the whole checkout flow. The Android and cloud schedules are separate in this release, and the QR does not transfer real money.
 
-Java 17 · Spring Boot · Spring Data JPA · Flyway · MySQL / H2
+[APK and setup](https://github.com/nguyenhonggiang2407/CourtMate/releases/tag/android-demo-2.2.0-20261203) · [CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47061285822) · [Verification scope](https://github.com/nguyenhonggiang2407/CourtMate/blob/main/docs/ANDROID_CI_RELEASE.md)
 
-[Repository](https://github.com/nguyenhonggiang2407/RunwayStudio) · [Checkout walkthrough](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ARCHITECTURE.md#checkout-đường-đọc-mã-và-bằng-chứng) · [MySQL tests](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/src/test/java/vn/runway/store/MySqlAcceptanceIT.java) · [CI](https://github.com/nguyenhonggiang2407/RunwayStudio/actions/workflows/ci.yml) · [Demo](https://runwaystudio-portfolio-demo.onrender.com)
+### 3. [YangSlots](https://github.com/nguyenhonggiang2407/YangSlots) · Java, Spring Boot, JDBC, H2
 
-The project builds on an inherited storefront. Its attribution records the baseline and unresolved rights for some inherited catalog images. [Attribution](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md)
+Resource reservations with five-minute holds. An integration test submits 20 requests for four places and checks for four successful holds, 16 conflicts and four stored reservations. The demo runs locally: start the app, load the sample schedule, and hold the 10:00 slot in Phòng họp Lotus.
 
-### 3. YangSlots
+[Local setup](https://github.com/nguyenhonggiang2407/YangSlots#chạy-thử) · [Concurrency test](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java#L179-L213) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
 
-Resource booking with five-minute holds. When time windows overlap, the backend checks peak concurrent usage before accepting a hold. Tests cover competing requests, expired holds, and retries with the same request key.
+### 4. [YangHomestay](https://github.com/nguyenhonggiang2407/YangHomestay) · PHP, JavaScript, Supabase PostgreSQL
 
-Java 17 · Spring Boot · Spring JDBC · H2 · Docker
+Hanoi homestay booking with server-side prices and availability checks. The PostgreSQL booking function locks the unit before checking overlaps and writing nightly prices. The published PHP architecture is distinct from the [Java Android client under review](https://github.com/nguyenhonggiang2407/YangHomestay/pull/8); local checks do not establish authenticated booking on the hosted PHP app.
 
-[Repository and local setup](https://github.com/nguyenhonggiang2407/YangSlots) · [Booking service](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/main/java/vn/yang/slots/BookingService.java) · [Reservation tests](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Demo](https://yangslots-demo.onrender.com)
+[Architecture](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verified local checks](https://github.com/nguyenhonggiang2407/YangHomestay/actions/runs/42628541499) · [Limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md)
 
-The repository preserves the original DTDD branch history and credits its MIT reference. [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
+### 5. [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft) · React, TypeScript, SVG
 
-## Full-stack and integration projects
+A 2D workspace planner with drag, keyboard controls, undo/redo and JSON/PNG export. Layouts stay in the browser. Published verification records 14 unit tests and 20 Chromium acceptance cases; no account or backend is required.
 
-| Project | Stack and review focus | Evidence and demo |
-| --- | --- | --- |
-| **4. [YangRent](https://github.com/nguyenhonggiang2407/YangRent)** | React, FastAPI, SQLAlchemy, PostgreSQL / SQLite. Rental requests, backend role checks and record ownership. | [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Demo](https://yangrent-portfolio-demo.onrender.com/) |
-| **5. [CampusDesk](https://github.com/nguyenhonggiang2407/CampusDesk)** | React, TypeScript, Express, SQLite. Student/staff ticket workflows, private notes and version-based edit conflict checks. | [CI](https://github.com/nguyenhonggiang2407/CampusDesk/actions/workflows/ci.yml) · [Demo](https://giang-campusdesk.onrender.com) |
-| **6. [YangHooks](https://github.com/nguyenhonggiang2407/YangHooks)** | Node.js, SQLite. Local webhook lab with HMAC verification, replay checks, and signing key rotation. | [CI](https://github.com/nguyenhonggiang2407/YangHooks/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangHooks/blob/main/NOTICE.md) |
-| **7. [PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger)** | React, TypeScript, Express, SQLite. Personal income, expenses, category budgets and CSV export. Integer USD cents, account-scoped records and transactional budget copying. | [Setup](https://github.com/nguyenhonggiang2407/PocketLedger#chạy-ở-máy-cá-nhân) · [CI](https://github.com/nguyenhonggiang2407/PocketLedger/actions/runs/41666708368) · [Verification](https://github.com/nguyenhonggiang2407/PocketLedger/blob/main/docs/portfolio-verification.md) |
+[Open app](https://nguyenhonggiang2407.github.io/DeskCraft/) · [CI and Pages](https://github.com/nguyenhonggiang2407/DeskCraft/actions/runs/47667497174) · [Verification](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/VERIFICATION.md)
 
-Render demos can take time to start. Use fictional details because temporary H2 and SQLite data can reset. YangRent uses mock payments. The repositories document test coverage and the scope of the demos. [YangRent source and image credits](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/source-notice.md) · [YangHomestay image credits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/image-sources.md)
+### 6. [YangRent](https://github.com/nguyenhonggiang2407/YangRent) · React, FastAPI, SQLAlchemy
 
-## Android Java project
+Rental listings and reservation requests with server-side role and ownership checks. The local SQLite integration test covers two competing holds for one room. Payments are simulated; SQLite test results do not establish PostgreSQL production behavior.
 
-### [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate)
+[Ownership and setup](https://github.com/nguyenhonggiang2407/YangRent) · [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Verification](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/verification.md)
 
-Java/XML/SQLite Android court-management app with a separate Python/FastAPI booking API. The main 2.2.0 demo now has a checked APK: **39 Android unit tests and 16 API tests passed**. Installed and opened first-time Admin setup on an Android 15/API 35 emulator; sign-in, checkout and cloud end-to-end flows were not tested in this smoke run.
+## Other backend and full-stack work
 
-[Download demo APK](https://github.com/nguyenhonggiang2407/CourtMate/releases/download/android-demo-2.2.0-20261203/CourtMate-2.2.0-demo-debug.apk) · [Release and installation guide](https://github.com/nguyenhonggiang2407/CourtMate/releases/tag/android-demo-2.2.0-20261203) · [CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47061285822) · [Scope and evidence](https://github.com/nguyenhonggiang2407/CourtMate/blob/main/docs/ANDROID_CI_RELEASE.md)
-
-<details>
-<summary>CourtMate — actual first launch on an isolated emulator</summary>
-
-<img src="https://raw.githubusercontent.com/nguyenhonggiang2407/CourtMate/b42b3c326435e5dd2f0d999e1e96af9b83c20a6a/docs/screenshots/android-first-launch-api35-20261203.jpg" width="300" alt="CourtMate first Admin setup running on an Android 15 emulator, with empty account fields">
-
-Unedited emulator capture; no account created or physical phone tested. Debug demo, with offline/cloud schedules still separate and no real banking integration. [Screenshot provenance](docs/SCREENSHOTS.md).
-
-</details>
+[CampusDesk](https://github.com/nguyenhonggiang2407/CampusDesk) · [YangHooks](https://github.com/nguyenhonggiang2407/YangHooks) · [PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger) · [All projects and source history](docs/PROJECTS.md)
 
 ## Desktop Java project
 
@@ -87,24 +67,7 @@ Unedited native capture from the extracted portable app, using fictional local n
 
 </details>
 
-## Frontend projects
-
-### [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft)
-
-A browser-local 2D workspace planner built with React, TypeScript and SVG. Two editable layouts, furniture library, direct pointer/touch movement, resize/rotation handles, grid snapping, placement warnings, undo/redo, JSON backups and PNG export. Mobile library/inspector drawers support keyboard focus and reduced motion.
-
-[Live app](https://nguyenhonggiang2407.github.io/DeskCraft/) · [Source and local setup](https://github.com/nguyenhonggiang2407/DeskCraft) · [CI](https://github.com/nguyenhonggiang2407/DeskCraft/actions/runs/47667497174) · [Verification](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/VERIFICATION.md)
-
-14 unit tests and 20 Chromium acceptance cases cover geometry, import/storage/history and actual desktop/emulated-touch interactions. It is illustrative 2D planning in pixels, without a Java backend, physical measurements, accounts or cloud sync. Layouts stay in the browser; JSON is the portable backup.
-
-<details>
-<summary>DeskCraft — actual running application</summary>
-
-[![DeskCraft workspace with original SVG furniture, captured from the running app](https://raw.githubusercontent.com/nguyenhonggiang2407/DeskCraft/e5b925c4020daf057e471ff46582b7c1bd549b5e/docs/screenshots/deskcraft-desktop.png)](https://nguyenhonggiang2407.github.io/DeskCraft/)
-
-Captured locally by Playwright on 6 December 2026; no generated mockup or product photograph. [Mobile capture and source notices](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/THIRD_PARTY.md).
-
-</details>
+## Other frontend work
 
 ### [REEL · St4](https://github.com/nguyenhonggiang2407/St4)
 
@@ -120,13 +83,6 @@ The existing St4 repository and its history are retained. New code has a scoped 
 [![REEL personal film journal running on GitHub Pages with an empty library](https://raw.githubusercontent.com/nguyenhonggiang2407/St4/b1f0f580f98d9e2a7834241793787eddbabeaa21/docs/screenshots/reel/live-welcome-desktop.png)](https://nguyenhonggiang2407.github.io/St4/)
 
 Captured from the public app on 3 December 2026. The Spring film frame retains its credited CC BY 4.0 license; the library starts empty. [Screenshot provenance](docs/SCREENSHOTS.md) · [Recorded public checks](https://github.com/nguyenhonggiang2407/St4/blob/b1f0f580f98d9e2a7834241793787eddbabeaa21/docs/VALIDATION.md)
-
-</details>
-
-<details>
-<summary>RunwayStudio storefront screenshot</summary>
-
-[![RunwayStudio storefront showing demo products](https://raw.githubusercontent.com/nguyenhonggiang2407/RunwayStudio/main/docs/screenshots/home-desktop-1440.png)](https://github.com/nguyenhonggiang2407/RunwayStudio)
 
 </details>
 
