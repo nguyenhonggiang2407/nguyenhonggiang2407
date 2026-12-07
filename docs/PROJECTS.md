@@ -1,6 +1,6 @@
 # More projects and source history
 
-The [profile README](../README.md#featured-projects) starts with YangHomestay, followed by RunwayStudio and YangSlots for Java backend work. This catalog covers other projects, coursework, and source history.
+The [profile README](../README.md#featured-projects) leads with YangHomestay as the flagship product. RunwayStudio and YangSlots are the Spring Boot examples; CourtMate, DeskCraft and YangRent add mobile, frontend and full-stack work. This catalog covers other projects, coursework, and source history.
 
 ## Backend companions
 
