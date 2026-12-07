@@ -6,7 +6,7 @@
 
 I'm an IT student in **Hanoi, Vietnam**, seeking a **part-time Java Backend / Full-stack internship**. I work with **Java 17, Spring Boot, REST APIs, and SQL**.
 
-My portfolio focuses on Java backend fundamentals: transaction boundaries, concurrency, validation, authorization and automated tests. **RunwayStudio** and **YangSlots** are my primary Java web projects; **CourtMate** adds Android Java experience. I also explore PHP/PostgreSQL and React-based applications.
+My portfolio focuses on transaction boundaries, concurrency, validation, authorization and automated tests. **YangHomestay** and **RunwayStudio** are my two flagship development priorities: hospitality booking and fashion commerce. My Java work uses Spring Boot; YangHomestay currently preserves its PHP/PostgreSQL application while Java migration candidates remain separate. **CourtMate** adds Android Java experience.
 
 [Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [More projects](docs/PROJECTS.md)
 
@@ -22,7 +22,17 @@ My portfolio focuses on Java backend fundamentals: transaction boundaries, concu
 | [DeskCraft](#deskcraft) | React, TypeScript, accessible browser interactions |
 
 
-### 1. RunwayStudio
+### 1. YangHomestay
+
+Hanoi homestay booking with availability by date, server-side pricing, and booking history. PostgreSQL locks the unit when accepting a booking, rechecks availability, and stores the price of each night at the time of booking.
+
+PHP · JavaScript · Supabase PostgreSQL
+
+[Repository](https://github.com/nguyenhonggiang2407/YangHomestay) · [Booking walkthrough](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verification and limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Demo](https://yanghomestay.helioho.st/)
+
+The current [upgrade candidate](https://github.com/nguyenhonggiang2407/YangHomestay/pull/15) adds customer-scoped retry receipts, a 90-night work limit, quote/booking rule parity and an accessible room gallery. The disposable PHP/PostgREST/PostgreSQL checks and remaining deployment limits are documented with the candidate.
+
+### 2. RunwayStudio
 
 Fashion storefront with a private wardrobe and cash-on-delivery checkout. The backend locks inventory rows before writing the order, inventory changes, and order history in one transaction. MySQL acceptance tests cover buyers competing for the last item, checkout retries, and stock restoration after cancellation.
 
@@ -30,9 +40,11 @@ Java 17 · Spring Boot · Spring Data JPA · Flyway · MySQL / H2
 
 [Repository](https://github.com/nguyenhonggiang2407/RunwayStudio) · [Checkout walkthrough](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ARCHITECTURE.md#checkout-đường-đọc-mã-và-bằng-chứng) · [MySQL tests](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/src/test/java/vn/runway/store/MySqlAcceptanceIT.java) · [CI](https://github.com/nguyenhonggiang2407/RunwayStudio/actions/workflows/ci.yml) · [Demo](https://runwaystudio-portfolio-demo.onrender.com)
 
-The project builds on an inherited storefront. Its attribution records the baseline and unresolved rights for some inherited catalog images. [Attribution](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md)
+The project builds on an inherited storefront. Unverified inherited catalog images have been retired from the current source; attribution documents the inherited code and the replacement illustrations. [Attribution](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md)
 
-### 2. YangSlots
+The current [upgrade candidate](https://github.com/nguyenhonggiang2407/RunwayStudio/pull/29) adds a full-order return workflow, exactly-once stock restoration, simulated refund records and paged order history. Refunds do not move money. Candidate verification and public deployment are recorded separately.
+
+### 3. YangSlots
 
 Resource booking with five-minute holds. When time windows overlap, the backend checks peak concurrent usage before accepting a hold. Tests cover competing requests, expired holds, and retries with the same request key.
 
@@ -41,14 +53,6 @@ Java 17 · Spring Boot · Spring JDBC · H2 · Docker
 [Repository and local setup](https://github.com/nguyenhonggiang2407/YangSlots) · [Booking service](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/main/java/vn/yang/slots/BookingService.java) · [Reservation tests](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · Public deployment not verified; use local setup
 
 The repository preserves the original DTDD branch history and credits its MIT reference. [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
-
-### 3. YangHomestay
-
-Hanoi homestay booking with availability by date, server-side pricing, and booking history. PostgreSQL locks the unit when accepting a booking, rechecks availability, and stores the price of each night at the time of booking.
-
-PHP · JavaScript · Supabase PostgreSQL
-
-[Repository](https://github.com/nguyenhonggiang2407/YangHomestay) · [Booking walkthrough](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verification and limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Demo](https://yanghomestay.helioho.st/)
 
 ## Full-stack and integration projects
 
@@ -138,7 +142,7 @@ Captured from the public app on 3 December 2026. The Spring film frame retains i
 <details>
 <summary>RunwayStudio storefront screenshot</summary>
 
-[![RunwayStudio storefront showing demo products](https://raw.githubusercontent.com/nguyenhonggiang2407/RunwayStudio/main/docs/screenshots/home-desktop-1440.png)](https://github.com/nguyenhonggiang2407/RunwayStudio)
+[![RunwayStudio storefront showing demo products](https://raw.githubusercontent.com/nguyenhonggiang2407/RunwayStudio/6df46211cc4bf6c28f8c850068a189d3c2b38acc/docs/screenshots/home-desktop-1440.png)](https://github.com/nguyenhonggiang2407/RunwayStudio)
 
 </details>
 
