@@ -2,19 +2,31 @@
 
 Final-year IT student in **Hanoi, Vietnam**, looking for a **part-time Java Backend or Full-stack internship**. I work with Java, Spring Boot, REST APIs and SQL, and use TypeScript and React for web interfaces.
 
-[Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [Project catalog](docs/PROJECTS.md) · [Java practice plan](docs/JAVA_BACKEND_30_DAY_PRACTICE.md)
+[Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [Project catalog](docs/PROJECTS.md)
 
 ## Featured projects
 
-If you have five minutes, start with **RunwayStudio** for transactional checkout or **YangSlots** for concurrency tests. The last two projects complement the Java work with frontend interaction and full-stack authorization.
+**YangHomestay** is my flagship product. For Java Backend roles, **RunwayStudio** and **YangSlots** provide direct evidence of Spring Boot, transactions and concurrency testing.
 
-### 1. [RunwayStudio](https://github.com/nguyenhonggiang2407/RunwayStudio) · Java, Spring Boot, MySQL
+### 1. [YangHomestay](https://github.com/nguyenhonggiang2407/YangHomestay) · PHP, JavaScript, Supabase PostgreSQL
+
+Hanoi homestay booking with server-side prices and availability checks. The PostgreSQL booking function locks the unit before checking overlaps and writing nightly prices. The published PHP architecture is distinct from the [Java Android client under review](https://github.com/nguyenhonggiang2407/YangHomestay/pull/8); the authenticated hosted booking flow has not been verified. In an isolated PostgreSQL review, two sessions competed for the same unit, and only one booking succeeded.
+
+[Architecture](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Main PHP checks](https://github.com/nguyenhonggiang2407/YangHomestay/actions/runs/42628541499) · [Limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Hosted guest catalog](https://yanghomestay.helioho.st/) · [PostgreSQL review](https://github.com/nguyenhonggiang2407/YangHomestay/pull/10) · [Guest video](https://github.com/nguyenhonggiang2407/YangHomestay/pull/12)
+
+### 2. [RunwayStudio](https://github.com/nguyenhonggiang2407/RunwayStudio) · Java, Spring Boot, MySQL
 
 An inherited fashion storefront extended with checkout and inventory safeguards. The backend locks inventory rows and writes the order, stock changes and history in one transaction. MySQL tests cover the last item, request retries and restoring stock after cancellation.
 
-[Checkout architecture](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ARCHITECTURE.md) · [MySQL tests](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/src/test/java/vn/runway/store/MySqlAcceptanceIT.java) · [CI](https://github.com/nguyenhonggiang2407/RunwayStudio/actions/runs/42038940707) · [Source and media rights](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md)
+[Checkout architecture](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ARCHITECTURE.md) · [MySQL tests](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/src/test/java/vn/runway/store/MySqlAcceptanceIT.java) · [CI](https://github.com/nguyenhonggiang2407/RunwayStudio/actions/runs/42038940707) · [Source and media rights](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md) · [Local video on media review branch](https://github.com/nguyenhonggiang2407/RunwayStudio/pull/25)
 
-### 2. [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate) · Android Java, SQLite, FastAPI
+### 3. [YangSlots](https://github.com/nguyenhonggiang2407/YangSlots) · Java, Spring Boot, JDBC, H2
+
+Resource reservations with five-minute holds. An integration test submits 20 requests for four places and checks for four successful holds, 16 conflicts and four stored reservations. For a reliable walkthrough, run locally, load the sample schedule, and hold the 10:00 slot in Phòng họp Lotus. The hosted booking page opened after a cold start on 7 December; a hosted hold was not tested.
+
+[Local setup](https://github.com/nguyenhonggiang2407/YangSlots#chạy-thử) · [Hosted entry (cold start)](https://yangslots-demo.onrender.com/) · [Concurrency test](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java#L179-L213) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md) · [Local booking video](https://github.com/nguyenhonggiang2407/YangSlots/pull/8)
+
+### 4. [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate) · Android Java, SQLite, FastAPI
 
 Six-person pickleball court management project. My assigned work was SQLite and data handling. The **2.2.0 demo** passed 39 Android unit tests and 16 backend tests; Android 15 emulator verification covered installation and first setup, not the whole checkout flow. The Android and cloud schedules are separate in this release, and the QR does not transfer real money.
 
@@ -22,29 +34,17 @@ Six-person pickleball court management project. My assigned work was SQLite and 
 
 A subsequent [webhook buffering fix](https://github.com/nguyenhonggiang2407/CourtMate/pull/6) was merged on 7 December 2026 after [API and Android CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47344173020) passed. The previously published APK is unchanged; no new banking integration or release is claimed.
 
-### 3. [YangSlots](https://github.com/nguyenhonggiang2407/YangSlots) · Java, Spring Boot, JDBC, H2
-
-Resource reservations with five-minute holds. An integration test submits 20 requests for four places and checks for four successful holds, 16 conflicts and four stored reservations. For a reliable walkthrough, run locally, load the sample schedule, and hold the 10:00 slot in Phòng họp Lotus. The hosted booking page opened after a cold start on 7 December; a hosted hold was not tested.
-
-[Local setup](https://github.com/nguyenhonggiang2407/YangSlots#chạy-thử) · [Hosted entry (cold start)](https://yangslots-demo.onrender.com/) · [Concurrency test](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java#L179-L213) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
-
-### 4. [YangHomestay](https://github.com/nguyenhonggiang2407/YangHomestay) · PHP, JavaScript, Supabase PostgreSQL
-
-Hanoi homestay booking with server-side prices and availability checks. The PostgreSQL booking function locks the unit before checking overlaps and writing nightly prices. The published PHP architecture is distinct from the [Java Android client under review](https://github.com/nguyenhonggiang2407/YangHomestay/pull/8); local checks do not establish authenticated booking on the hosted PHP app.
-
-[Architecture](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verified local checks](https://github.com/nguyenhonggiang2407/YangHomestay/actions/runs/42628541499) · [Limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Hosted guest catalog](https://yanghomestay.helioho.st/)
-
 ### 5. [DeskCraft](https://github.com/nguyenhonggiang2407/DeskCraft) · React, TypeScript, SVG
 
 A 2D workspace planner with drag, keyboard controls, undo/redo and JSON/PNG export. Layouts stay in the browser. Published verification records 14 unit tests and 20 Chromium acceptance cases; no account or backend is required.
 
-[Open app](https://nguyenhonggiang2407.github.io/DeskCraft/) · [CI and Pages](https://github.com/nguyenhonggiang2407/DeskCraft/actions/runs/47667497174) · [Verification](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/VERIFICATION.md)
+[Open app](https://nguyenhonggiang2407.github.io/DeskCraft/) · [CI and Pages](https://github.com/nguyenhonggiang2407/DeskCraft/actions/runs/47667497174) · [Verification](https://github.com/nguyenhonggiang2407/DeskCraft/blob/main/docs/VERIFICATION.md) · [Video](https://github.com/nguyenhonggiang2407/DeskCraft/pull/1)
 
 ### 6. [YangRent](https://github.com/nguyenhonggiang2407/YangRent) · React, FastAPI, SQLAlchemy
 
 Rental listings and reservation requests with server-side role and ownership checks. The local SQLite integration test covers two competing holds for one room. Payments are simulated; SQLite test results do not establish PostgreSQL production behavior.
 
-[Ownership and setup](https://github.com/nguyenhonggiang2407/YangRent) · [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Verification](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/verification.md) · [Hosted guest catalog](https://yangrent-portfolio-demo.onrender.com/)
+[Ownership and setup](https://github.com/nguyenhonggiang2407/YangRent) · [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Verification](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/verification.md) · [Hosted guest catalog](https://yangrent-portfolio-demo.onrender.com/) · [Guest video](https://github.com/nguyenhonggiang2407/YangRent/pull/6)
 
 ## Other backend and full-stack work
 
