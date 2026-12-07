@@ -36,7 +36,18 @@ Resource booking with five-minute holds. When time windows overlap, the backend 
 
 Java 17 · Spring Boot · Spring JDBC · H2 · Docker
 
-[Repository and local setup](https://github.com/nguyenhonggiang2407/YangSlots) · [Booking service](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/main/java/vn/yang/slots/BookingService.java) · [Reservation tests](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Demo](https://yangslots-demo.onrender.com)
+[Repository and local setup](https://github.com/nguyenhonggiang2407/YangSlots) · [Booking service](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/main/java/vn/yang/slots/BookingService.java) · [Reservation tests](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml)
+
+**Try it locally (about five minutes).** Follow the local setup above, open `http://127.0.0.1:3150`, choose **Thử lịch mẫu**, then select **Phòng họp Lotus** and the 10:00 slot to start a five-minute hold. The hosted link was not usable in the 6 December browser check; local setup is the recommended review path.
+
+**Backend evidence:** a Spring/H2 integration test sends 20 competing requests for four slots and asserts four successful holds, 16 conflicts, and exactly four saved reservations. [Read the test](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java#L179-L213).
+
+<details>
+<summary>YangSlots — local hold and countdown</summary>
+
+![YangSlots local demo showing a reservation hold and its countdown](https://raw.githubusercontent.com/nguyenhonggiang2407/YangSlots/main/docs/screenshots/hold.png)
+
+</details>
 
 The repository preserves the original DTDD branch history and credits its MIT reference. [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
 
