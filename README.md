@@ -22,9 +22,9 @@ Six-person pickleball court management project. My assigned work was SQLite and 
 
 ### 3. [YangSlots](https://github.com/nguyenhonggiang2407/YangSlots) · Java, Spring Boot, JDBC, H2
 
-Resource reservations with five-minute holds. An integration test submits 20 requests for four places and checks for four successful holds, 16 conflicts and four stored reservations. The demo runs locally: start the app, load the sample schedule, and hold the 10:00 slot in Phòng họp Lotus.
+Resource reservations with five-minute holds. An integration test submits 20 requests for four places and checks for four successful holds, 16 conflicts and four stored reservations. For a reliable walkthrough, run locally, load the sample schedule, and hold the 10:00 slot in Phòng họp Lotus. The hosted booking page opened after a cold start on 7 December; a hosted hold was not tested.
 
-[Local setup](https://github.com/nguyenhonggiang2407/YangSlots#chạy-thử) · [Concurrency test](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java#L179-L213) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
+[Local setup](https://github.com/nguyenhonggiang2407/YangSlots#chạy-thử) · [Hosted entry (cold start)](https://yangslots-demo.onrender.com/) · [Concurrency test](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java#L179-L213) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
 
 ### 4. [YangHomestay](https://github.com/nguyenhonggiang2407/YangHomestay) · PHP, JavaScript, Supabase PostgreSQL
 
