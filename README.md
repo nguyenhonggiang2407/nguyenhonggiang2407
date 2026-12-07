@@ -14,10 +14,10 @@ My portfolio focuses on transaction boundaries, concurrency, validation, authori
 
 | Project | Technical focus |
 | --- | --- |
-| [RunwayStudio](#1-runwaystudio) | Spring Boot, inventory transactions, MySQL |
-| [YangSlots](#2-yangslots) | Spring JDBC, reservation concurrency, idempotency |
+| [YangHomestay](#1-yanghomestay) | PostgreSQL booking RPC, server-side pricing, customer-scoped retries |
+| [RunwayStudio](#2-runwaystudio) | Spring Boot, inventory transactions, order returns, MySQL |
+| [YangSlots](#3-yangslots) | Spring JDBC, reservation concurrency, idempotency |
 | [CourtMate](#courtmate) | Android Java, SQLite, FastAPI integration |
-| [YangHomestay](#3-yanghomestay) | PostgreSQL booking RPC and server-side pricing |
 | [YangRent](https://github.com/nguyenhonggiang2407/YangRent) | FastAPI, record ownership, rental workflows |
 | [DeskCraft](#deskcraft) | React, TypeScript, accessible browser interactions |
 
