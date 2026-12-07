@@ -6,21 +6,23 @@
 
 I'm an IT student in **Hanoi, Vietnam**, seeking a **part-time Java Backend / Full-stack internship**. I work with **Java 17, Spring Boot, REST APIs, and SQL**.
 
-**YangHomestay** is my main project. **RunwayStudio** and **YangSlots** show how I work with checkout and reservation transactions in Java.
+My portfolio focuses on Java backend fundamentals: transaction boundaries, concurrency, validation, authorization and automated tests. **RunwayStudio** and **YangSlots** are my primary Java web projects; **CourtMate** adds Android Java experience. I also explore PHP/PostgreSQL and React-based applications.
 
 [Email](mailto:nguyenhonggiang.profile@gmail.com) · [Featured projects](#featured-projects) · [More projects](docs/PROJECTS.md)
 
 ## Featured projects
 
-### 1. YangHomestay
+| Project | Technical focus |
+| --- | --- |
+| [RunwayStudio](#1-runwaystudio) | Spring Boot, inventory transactions, MySQL |
+| [YangSlots](#2-yangslots) | Spring JDBC, reservation concurrency, idempotency |
+| [CourtMate](#courtmate) | Android Java, SQLite, FastAPI integration |
+| [YangHomestay](#3-yanghomestay) | PostgreSQL booking RPC and server-side pricing |
+| [YangRent](https://github.com/nguyenhonggiang2407/YangRent) | FastAPI, record ownership, rental workflows |
+| [DeskCraft](#deskcraft) | React, TypeScript, accessible browser interactions |
 
-Hanoi homestay booking with availability by date, server-side pricing, and booking history. PostgreSQL locks the unit when accepting a booking, rechecks availability, and stores the price of each night at the time of booking.
 
-PHP · JavaScript · Supabase PostgreSQL
-
-[Repository](https://github.com/nguyenhonggiang2407/YangHomestay) · [Booking walkthrough](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verification and limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Demo](https://yanghomestay.helioho.st/)
-
-### 2. RunwayStudio
+### 1. RunwayStudio
 
 Fashion storefront with a private wardrobe and cash-on-delivery checkout. The backend locks inventory rows before writing the order, inventory changes, and order history in one transaction. MySQL acceptance tests cover buyers competing for the last item, checkout retries, and stock restoration after cancellation.
 
@@ -30,24 +32,32 @@ Java 17 · Spring Boot · Spring Data JPA · Flyway · MySQL / H2
 
 The project builds on an inherited storefront. Its attribution records the baseline and unresolved rights for some inherited catalog images. [Attribution](https://github.com/nguyenhonggiang2407/RunwayStudio/blob/main/docs/ATTRIBUTION.md)
 
-### 3. YangSlots
+### 2. YangSlots
 
 Resource booking with five-minute holds. When time windows overlap, the backend checks peak concurrent usage before accepting a hold. Tests cover competing requests, expired holds, and retries with the same request key.
 
 Java 17 · Spring Boot · Spring JDBC · H2 · Docker
 
-[Repository and local setup](https://github.com/nguyenhonggiang2407/YangSlots) · [Booking service](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/main/java/vn/yang/slots/BookingService.java) · [Reservation tests](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · [Demo](https://yangslots-demo.onrender.com)
+[Repository and local setup](https://github.com/nguyenhonggiang2407/YangSlots) · [Booking service](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/main/java/vn/yang/slots/BookingService.java) · [Reservation tests](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/src/test/java/vn/yang/slots/ReservationsTest.java) · [CI](https://github.com/nguyenhonggiang2407/YangSlots/actions/workflows/ci.yml) · Public deployment not verified; use local setup
 
 The repository preserves the original DTDD branch history and credits its MIT reference. [Source credits](https://github.com/nguyenhonggiang2407/YangSlots/blob/main/NOTICE.md)
+
+### 3. YangHomestay
+
+Hanoi homestay booking with availability by date, server-side pricing, and booking history. PostgreSQL locks the unit when accepting a booking, rechecks availability, and stores the price of each night at the time of booking.
+
+PHP · JavaScript · Supabase PostgreSQL
+
+[Repository](https://github.com/nguyenhonggiang2407/YangHomestay) · [Booking walkthrough](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/architecture.md) · [Verification and limits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/verification.md) · [Demo](https://yanghomestay.helioho.st/)
 
 ## Full-stack and integration projects
 
 | Project | Stack and review focus | Evidence and demo |
 | --- | --- | --- |
-| **4. [YangRent](https://github.com/nguyenhonggiang2407/YangRent)** | React, FastAPI, SQLAlchemy, PostgreSQL / SQLite. Rental requests, backend role checks and record ownership. | [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Demo](https://yangrent-portfolio-demo.onrender.com/) |
-| **5. [CampusDesk](https://github.com/nguyenhonggiang2407/CampusDesk)** | React, TypeScript, Express, SQLite. Student/staff ticket workflows, private notes and version-based edit conflict checks. | [CI](https://github.com/nguyenhonggiang2407/CampusDesk/actions/workflows/ci.yml) · [Demo](https://giang-campusdesk.onrender.com) |
-| **6. [YangHooks](https://github.com/nguyenhonggiang2407/YangHooks)** | Node.js, SQLite. Local webhook lab with HMAC verification, replay checks, and signing key rotation. | [CI](https://github.com/nguyenhonggiang2407/YangHooks/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangHooks/blob/main/NOTICE.md) |
-| **7. [PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger)** | React, TypeScript, Express, SQLite. Personal income, expenses, category budgets and CSV export. Integer USD cents, account-scoped records and transactional budget copying. | [Setup](https://github.com/nguyenhonggiang2407/PocketLedger#chạy-ở-máy-cá-nhân) · [CI](https://github.com/nguyenhonggiang2407/PocketLedger/actions/runs/41666708368) · [Verification](https://github.com/nguyenhonggiang2407/PocketLedger/blob/main/docs/portfolio-verification.md) |
+| **[YangRent](https://github.com/nguyenhonggiang2407/YangRent)** | React, FastAPI, SQLAlchemy, PostgreSQL / SQLite. Rental requests, backend role checks and record ownership. | [CI](https://github.com/nguyenhonggiang2407/YangRent/actions/workflows/ci.yml) · [Demo](https://yangrent-portfolio-demo.onrender.com/) |
+| **[CampusDesk](https://github.com/nguyenhonggiang2407/CampusDesk)** | React, TypeScript, Express, SQLite. Student/staff ticket workflows, private notes and version-based edit conflict checks. | [CI](https://github.com/nguyenhonggiang2407/CampusDesk/actions/workflows/ci.yml) · [Demo](https://giang-campusdesk.onrender.com) |
+| **[YangHooks](https://github.com/nguyenhonggiang2407/YangHooks)** | Node.js, SQLite. Local webhook lab with HMAC verification, replay checks, and signing key rotation. | [CI](https://github.com/nguyenhonggiang2407/YangHooks/actions/workflows/ci.yml) · [Source credits](https://github.com/nguyenhonggiang2407/YangHooks/blob/main/NOTICE.md) |
+| **[PocketLedger](https://github.com/nguyenhonggiang2407/PocketLedger)** | React, TypeScript, Express, SQLite. Personal income, expenses, category budgets and CSV export. Integer USD cents, account-scoped records and transactional budget copying. | [Setup](https://github.com/nguyenhonggiang2407/PocketLedger#chạy-ở-máy-cá-nhân) · [CI](https://github.com/nguyenhonggiang2407/PocketLedger/actions/runs/41666708368) · [Verification](https://github.com/nguyenhonggiang2407/PocketLedger/blob/main/docs/portfolio-verification.md) |
 
 Render demos can take time to start. Use fictional details because temporary H2 and SQLite data can reset. YangRent uses mock payments. The repositories document test coverage and the scope of the demos. [YangRent source and image credits](https://github.com/nguyenhonggiang2407/YangRent/blob/main/docs/source-notice.md) · [YangHomestay image credits](https://github.com/nguyenhonggiang2407/YangHomestay/blob/main/docs/image-sources.md)
 
@@ -55,7 +65,7 @@ Render demos can take time to start. Use fictional details because temporary H2 
 
 ### [CourtMate](https://github.com/nguyenhonggiang2407/CourtMate)
 
-Java/XML/SQLite Android court-management app with a separate Python/FastAPI booking API. The main 2.2.0 demo now has a checked APK: **39 Android unit tests and 16 API tests passed**. Installed and opened first-time Admin setup on an Android 15/API 35 emulator; sign-in, checkout and cloud end-to-end flows were not tested in this smoke run.
+Java/XML/SQLite Android court-management app with a separate Python/FastAPI booking API. The published 2.2.0 demo has a checked APK: **39 Android unit tests and 16 API tests passed**. Installed and opened first-time Admin setup on an Android 15/API 35 emulator; sign-in, checkout and cloud end-to-end flows were not tested in this smoke run.
 
 [Download demo APK](https://github.com/nguyenhonggiang2407/CourtMate/releases/download/android-demo-2.2.0-20261203/CourtMate-2.2.0-demo-debug.apk) · [Release and installation guide](https://github.com/nguyenhonggiang2407/CourtMate/releases/tag/android-demo-2.2.0-20261203) · [CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47061285822) · [Scope and evidence](https://github.com/nguyenhonggiang2407/CourtMate/blob/main/docs/ANDROID_CI_RELEASE.md)
 
@@ -67,6 +77,8 @@ Java/XML/SQLite Android court-management app with a separate Python/FastAPI book
 Unedited emulator capture; no account created or physical phone tested. Debug demo, with offline/cloud schedules still separate and no real banking integration. [Screenshot provenance](docs/SCREENSHOTS.md).
 
 </details>
+
+A subsequent [webhook buffering fix](https://github.com/nguyenhonggiang2407/CourtMate/pull/6) was merged on 7 December 2026 after [API and Android CI](https://github.com/nguyenhonggiang2407/CourtMate/actions/runs/47344173020) passed. The previously published APK is unchanged; no new banking integration or release is claimed.
 
 ## Desktop Java project
 
