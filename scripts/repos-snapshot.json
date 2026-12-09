@@ -1,6 +1,6 @@
 {
   "owner": "nguyenhonggiang2407",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "repositories": [
     {
       "name": "ApplyFlow",
@@ -33,7 +33,7 @@
       "name": "DeskCraft",
       "language": "TypeScript",
       "homepage": "https://nguyenhonggiang2407.github.io/DeskCraft/",
-      "size": 2754,
+      "size": 5592,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/DeskCraft"
@@ -69,7 +69,7 @@
       "name": "nguyenhonggiang2407",
       "language": "JavaScript",
       "homepage": null,
-      "size": 1988,
+      "size": 1990,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/nguyenhonggiang2407"
@@ -87,7 +87,7 @@
       "name": "RunwayStudio",
       "language": "Java",
       "homepage": "https://runwaystudio-portfolio-demo.onrender.com",
-      "size": 64809,
+      "size": 68172,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/RunwayStudio"
@@ -141,7 +141,7 @@
       "name": "YangHomestay",
       "language": "PHP",
       "homepage": "https://yanghomestay.helioho.st/",
-      "size": 99505,
+      "size": 103694,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangHomestay"
@@ -195,7 +195,7 @@
       "name": "YangRent",
       "language": "JavaScript",
       "homepage": "https://yangrent-portfolio-demo.onrender.com/",
-      "size": 7764,
+      "size": 10703,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangRent"
@@ -204,7 +204,7 @@
       "name": "YangSlots",
       "language": "Java",
       "homepage": null,
-      "size": 5954,
+      "size": 7530,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/YangSlots"
