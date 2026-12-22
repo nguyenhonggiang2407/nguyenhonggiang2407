@@ -1,6 +1,6 @@
 {
   "owner": "nguyenhonggiang2407",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "repositories": [
     {
       "name": "ApplyFlow",
@@ -69,7 +69,7 @@
       "name": "nguyenhonggiang2407",
       "language": "JavaScript",
       "homepage": null,
-      "size": 2014,
+      "size": 2016,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/nguyenhonggiang2407"
@@ -87,7 +87,7 @@
       "name": "RunwayStudio",
       "language": "Java",
       "homepage": "https://runwaystudio-portfolio-demo.onrender.com",
-      "size": 68194,
+      "size": 68196,
       "fork": false,
       "private": false,
       "html_url": "https://github.com/nguyenhonggiang2407/RunwayStudio"
